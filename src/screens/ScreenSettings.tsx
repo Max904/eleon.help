@@ -1,15 +1,11 @@
-import { Str } from "../components/Str";
-import { Fragment, ReactNode } from "react";
+import { ReactNode } from "react";
 import { useTranslation } from "react-i18next";
-import { FancyLink } from "../components/FancyLink";
 import { Flex } from "../components/Flex";
 import { PageTitle } from "../components/PageTitle";
 import { RadioGroup } from "../components/RadioGroup";
 import { Select } from "../components/Select";
-import { useVersionGroup } from "../hooks/useVersionGroup";
 import { useLanguage } from "../hooks/useLanguage";
 import { useTheme } from "../hooks/useTheme";
-import { useTypeCount } from "../hooks/useTypeCount";
 import { getDesiredLanguage, isLang } from "../misc/detectLanguage";
 import {
   formatLanguageCompletion,
@@ -17,10 +13,6 @@ import {
   showLang,
   unofficialLanguages,
 } from "../misc/lang";
-import { useBattleVariant } from "../hooks/useBattleVariant";
-import versionsData from "../../data/versions.json" with { type: "json" };
-import { pickTranslation } from "../misc/pickTranslation";
-import { getVersionGroupName } from "../misc/versionGroup";
 
 function formatOptgroupLabel(label: string) {
   return `— ${label} ————`;
@@ -28,11 +20,8 @@ function formatOptgroupLabel(label: string) {
 
 export function ScreenSettings(): ReactNode {
   const { t, i18n } = useTranslation();
-  const [versionGroup, setVersionGroup] = useVersionGroup();
   const [language, setLanguage] = useLanguage();
   const [theme, setTheme] = useTheme();
-  const [typeCount, setTypeCount] = useTypeCount();
-  const [battleVariant, setBattleVariant] = useBattleVariant();
   const autoLang = getDesiredLanguage() || "en";
 
   return (
@@ -49,16 +38,9 @@ export function ScreenSettings(): ReactNode {
           <Select
             label={t("more.settings.language.label")}
             value={language}
-            helpText={
-              <>
-                Please{" "}
-                <FancyLink to="/translation/">help me translate</FancyLink> this
-                site. <span aria-hidden="true">🌎</span>
-              </>
-            }
             onChange={(event) => {
               setLanguage(event.target.value);
-              i18n.changeLanguage(language);
+              i18n.changeLanguage(event.target.value || autoLang);
             }}
           >
             <optgroup
@@ -100,45 +82,6 @@ export function ScreenSettings(): ReactNode {
             </optgroup>
           </Select>
 
-          <Select
-            label={t("more.settings.versionGroup.label")}
-            value={versionGroup}
-            helpText={<Str id="more.settings.versionGroup.help" />}
-            onChange={(event) => {
-              setVersionGroup(event.target.value);
-            }}
-          >
-            <option value="">
-              <Str id="more.settings.versionGroup.values.all" />
-            </option>
-            {Object.entries(versionsData.generationsToVersionGroups)
-              .toReversed()
-              .map(([gen, vgs]) => {
-                const groupLabel = pickTranslation(
-                  (versionsData.generationNames as any)[gen],
-                  language,
-                );
-                return (
-                  <Fragment key={gen}>
-                    <optgroup label={formatOptgroupLabel(groupLabel)}>
-                      {vgs.toReversed().map((vg) => {
-                        const vgn = getVersionGroupName({
-                          versionGroup: vg,
-                          language,
-                          t,
-                        });
-                        return (
-                          <option key={vg} value={vg}>
-                            {vgn}
-                          </option>
-                        );
-                      })}
-                    </optgroup>
-                  </Fragment>
-                );
-              })}
-          </Select>
-
           <RadioGroup
             label={t("more.settings.theme.label")}
             value={theme}
@@ -162,44 +105,6 @@ export function ScreenSettings(): ReactNode {
               },
             ]}
             onChange={(option) => void setTheme(option.value)}
-          />
-
-          <RadioGroup
-            label={t("more.settings.typeCount.label")}
-            value={typeCount}
-            helpText={t("more.settings.typeCount.help")}
-            onChange={(option) => {
-              setTypeCount(option.value);
-            }}
-            options={[
-              {
-                value: "2",
-                label: t("more.settings.typeCount.values.2"),
-              },
-              {
-                value: "3",
-                label: t("more.settings.typeCount.values.3"),
-              },
-            ]}
-          />
-
-          <RadioGroup
-            label={t("more.settings.battleVariant.label")}
-            value={battleVariant}
-            helpText={t("more.settings.battleVariant.help")}
-            onChange={(option) => {
-              setBattleVariant(option.value);
-            }}
-            options={[
-              {
-                value: "regular",
-                label: t("more.settings.battleVariant.values.regular"),
-              },
-              {
-                value: "inverse_battle",
-                label: t("more.settings.battleVariant.values.inverse_battle"),
-              },
-            ]}
           />
         </Flex>
       </Flex>

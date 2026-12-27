@@ -325,8 +325,8 @@ export function ScreenDevStyleGuide(): ReactNode {
               hex={typeColor("water")}
             />
             <SeedSwatch
-              label="Tertiary Seed · Grass"
-              hex={typeColor("grass")}
+              label="Tertiary Seed · Flora"
+              hex={typeColor("flora")}
             />
             <SeedSwatch
               label="Neutral Seed · Electric"

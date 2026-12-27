@@ -1,189 +1,18 @@
 {
-  "title": "ポケモン タイプ けいさんき",
   "navigation": {
     "offense": "オフェンス",
-    "defense": "デフェンス",
-    "pokedex": "ポケモンずかん"
-  },
-  "offense": {
-    "chooseTypes": "複数のタイプを選択",
-    "abilities": {
-      "choose": "特性を選択"
-    },
-    "specialMoves": {
-      "choose": "得意技を選択",
-      "names": {
-        "freeze-dry": "フリーズドライ",
-        "thousand_arrows": "サウザンアロー",
-        "flying_press": "フライングプレス"
-      }
-    },
-    "coverage": {
-      "heading": "ポケモン図鑑内のタイプ相性",
-      "edit": "リストを編集"
-    },
-    "teraPokemon": "テラスタルポケモン",
-    "coverageList": {
-      "empty": "ポケモンが見つからないか、タイプが未選択です。"
-    }
-  },
-  "coverage": {
-    "heading": "弱点のカバー範囲",
-    "paragraph1": "異なるポケモンのための弱点カバー範囲を見るためにカスタムポケモンずかんのCSVファイルを読み込み/エクスポートします。",
-    "paragraph2": "CSVデータはカラムの順番ではなくカラムのヘッダーネーム順で呼ばれます。追加したり並べ替えても処理に影響はありません。（例:「ランク」カラムを足す、「注釈」カラムを足す）",
-    "paragraph3": "CSVファイルはGoogle Sheets、Microsoft Excel、OpenOffice、LibreOffice、Notepadなどで編集できます",
-    "csvHeaders": {
-      "number": "数字",
-      "name": "名前",
-      "type1": "１つ目のタイプ",
-      "type2": "２つ目のタイプ",
-      "type3": "３つ目のタイプ"
-    },
-    "export": {
-      "button": "書き出し",
-      "description": "デフォルトのポケモンずかんをCSVに書き出す"
-    },
-    "import": {
-      "button": "インポート",
-      "description": "編集されたポケモンずかんのCSVファイルをインポートする"
-    },
-    "reset": {
-      "button": "リセット",
-      "description": "デフォルトのポケモンずかんにリセットする"
-    },
-    "filename": "PKMN.helpのタイプ.csv",
-    "status": {
-      "imported": "「{{ file }}」から{{ n }}のポケモンのすがたをインポートした",
-      "exported": "デフォルトのポケモンのすがたを書き出した",
-      "reset": "デフォルトのポケモンのすがたを読み込んだ",
-      "errored": "CSV読み込みエラー。ヘッダーの名前を変えないでください"
-    }
+    "defense": "デフェンス"
   },
   "defense": {
-    "chooseAbility": "特性",
-    "chooseTeraType": "テラスタイプ",
-    "abilityNames": {
-      "none": "なし",
-      "tinted_lens": "いろめがね",
-      "scrappy": "きもったま",
-      "tera_shell": "テラスシェル",
-      "filter": "フィルター",
-      "wonder_guard": "ふしぎなまもり",
-      "delta_stream": "デルタストリーム",
-      "fluffy": "もふもふ",
-      "purifying_salt": "きよめのしお",
-      "heatproof": "たいねつ",
-      "water_bubble": "すいほう",
-      "thick_fat": "あついしぼう",
-      "earth_eater": "どしょく",
-      "levitate": "ふゆう",
-      "flash_fire": "もらいび",
-      "well_baked_body": "こんがりボディ",
-      "dry_skin": "かんそうはだ",
-      "storm_drain": "よびみず",
-      "water_absorb": "ちょすい",
-      "sap_sipper": "そうしょく",
-      "lightning_rod": "ひらいしん",
-      "motor_drive": "でんきエンジン",
-      "volt_absorb": "ちくでん",
-      "primordial_sea": "はじまりのうみ",
-      "desolate_land": "おわりのだいち",
-      "solid_rock": "ハードロック",
-      "prism_armor": "プリズムアーマー"
-    },
-    "mode": {
-      "solo": "ソロ",
-      "team": "パーティ"
-    },
     "team": {
       "tableHeading": "タイプ相性表",
-      "heading": "手持ちポケモンを編集",
-      "add": "ポケモンを追加",
-      "displayType": "テーブル形式",
-      "weak": "弱点相性表",
-      "resist": "耐性相性表",
-      "simple": "簡単なフォーマット",
-      "complex": "詳細なフォーマット",
       "type": "タイプ",
       "edit": "変える",
       "remove": "消す"
-    },
-    "chooseTypes": "複数のタイプを選択"
-  },
-  "pokedex": {
-    "search": {
-      "description": "名前、番号、タイプで検索できます",
-      "help": "ヘルプ",
-      "helpLong": "ヘルプ、Pokédexを検索",
-      "notFound": "ポケモンが見つかりませんでした"
-    },
-    "cry": {
-      "text": "鳴き声"
-    },
-    "shiny": {
-      "text": "色違い"
-    },
-    "pagination": {
-      "next": "次",
-      "nextLong": "次",
-      "previous": "前",
-      "previousLong": "前",
-      "firstLong": "最初",
-      "lastLong": "最終"
-    },
-    "stats": {
-      "hp": "HP",
-      "hpLong": "HP",
-      "attack": "こうげき",
-      "attackLong": "こうげき",
-      "defense": "ぼうぎょ",
-      "defenseLong": "ぼうぎょ",
-      "specialAttack": "とくこう",
-      "specialAttackLong": "とくこう",
-      "specialDefense": "とくぼう",
-      "specialDefenseLong": "とくぼう",
-      "speed": "すばやさ",
-      "speedLong": "すばやさ",
-      "total": "合計",
-      "totalLong": "合計"
-    }
-  },
-  "pokedexHelp": {
-    "searchByName": {
-      "heading": "名前で検索",
-      "description": "ポケモン名で検索することが出来ます。部分一致でも検索することが出来ます。誤字は検索できません。"
-    },
-    "searchByNumber": {
-      "heading": "番号で検索",
-      "description": "#001のかわりに1のような自然な番号で検索する。"
-    },
-    "searchByType": {
-      "heading": "タイプで検索",
-      "description": "タイプで検索する方法についてのいくつかの例"
-    },
-    "searchExamples": {
-      "type": {
-        "query": "ほのお",
-        "description": "どのすがたであっても「ほのお」を含むポケモンを検索する（例：ヒトカゲ、リザードン、ロトム）。"
-      },
-      "doubleType": {
-        "query": "みず　ひこう",
-        "description": "みず／ひこう（例：ギャラドス）またはひこう/みず（例：ウッウ）に一致するポケモンを検索する。"
-      },
-      "singleType": {
-        "query": "くさ　なし",
-        "description": "くさタイプだけをもち、2つ目のタイプを持たないポケモンを検索する。(例モンジャラ、チコリータ)"
-      }
     }
   },
   "more": {
-    "contact": {
-      "heading": "運営者に連絡",
-      "intro": "こんにちは、私は<homepage>セージ</homepage>です。ポケモン・タイプ・けいさんきを作りました。",
-      "email": "考えとありがとうを<email>pkmn@wavebeem.com</email>に電子メールで送ってください。"
-    },
     "settings": {
-      "heading": "設定",
       "language": {
         "label": "言語",
         "default": "自動言語検出",
@@ -199,19 +28,7 @@
           "dark": "ダーク（闇）",
           "night": "ナイト（夜）"
         }
-      },
-      "typeCount": {
-        "label": "タイプの数",
-        "help": "「もりののろい」か「ハロウィン」を使うとき、このセッティングを使います。",
-        "values": {
-          "2": "２つのタイプ",
-          "3": "３つのタイプ"
-        }
       }
-    },
-    "changes": {
-      "heading": "新機能",
-      "description": "<changelog>changelog</changelog>の新しい内容"
     },
     "help": {
       "heading": "ヘルプ",
@@ -220,46 +37,12 @@
         "button": "リセット"
       }
     },
-    "privacy": {
-      "heading": "プライバシー",
-      "description": "広告を掲載したり、個人データを盗んだりすることは決してありません。 私は<plausible>Plausible Analytics</plausible>を使用しています。これは、自己資金で独立しており、EUでホストされており、コンピューターにcookieを保存しません。"
-    },
-    "givingBack": {
-      "heading": "感謝の気持ちを表す",
-      "description": "私はこのサイトの改善に数えられないほどの時間を費やしています。もしサイトが気に入ったらBIPOCとトランスジェンダーの権利のためのチャリティーに寄付することを検討下さい。"
-    },
-    "thanks": {
-      "heading": "助けた人々"
-    },
     "openSource": {
-      "heading": "オープンソース",
-      "description": "ソースコードは<github>GitHub</github>上で有効です。"
+      "heading": "オープンソース"
     },
     "legalInfo": {
       "heading": "法的情報"
     }
-  },
-  "types": {
-    "normal": "ノーマル",
-    "fighting": "かくとう",
-    "flying": "ひこう",
-    "poison": "どく",
-    "ground": "じめん",
-    "rock": "いわ",
-    "bug": "むし",
-    "ghost": "ゴースト",
-    "steel": "はがね",
-    "fire": "ほのお",
-    "water": "みず",
-    "grass": "くさ",
-    "electric": "でんき",
-    "psychic": "エスパー",
-    "ice": "こおり",
-    "dragon": "ドラゴン",
-    "dark": "あく",
-    "fairy": "フェアリー",
-    "stellar": "ステラ",
-    "none": "なし"
   },
   "banners": {
     "updateReady": {

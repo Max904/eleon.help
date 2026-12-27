@@ -1,9 +1,9 @@
 {
   "private": true,
   "version": "0.0.0",
-  "name": "PKMN.help",
+  "name": "eleon.help",
   "type": "module",
-  "description": "PKMN.help - Pokémon Type Calculator",
+  "description": "Eleon.help - Eleons Type Calculator",
   "scripts": {
     "add-translation": "tsx ./bin/add-translation.ts",
     "copy-translations": "tsx ./bin/copy-translations.ts",

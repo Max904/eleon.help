@@ -1,188 +1,18 @@
 {
-  "title": "Calculator pentru tipurile Pokémoni-lor",
   "navigation": {
     "offense": "Atac",
-    "defense": "Protecție",
-    "pokedex": "Pokédex"
-  },
-  "offense": {
-    "chooseTypes": "Alege tipuri",
-    "abilities": {
-      "choose": "Alege abilități"
-    },
-    "specialMoves": {
-      "choose": "Alege abilități speciale",
-      "names": {
-        "freeze-dry": "Freeze-Dry",
-        "thousand_arrows": "Thousand Arrows",
-        "flying_press": "Flying Press"
-      }
-    },
-    "coverage": {
-      "heading": "Acoperire Pokédex",
-      "edit": "Editează lista"
-    },
-    "teraPokemon": "Pokémoni Tera",
-    "coverageList": {
-      "empty": "Niciun Pokémon găsit sau niciun tip selectat"
-    }
-  },
-  "coverage": {
-    "heading": "Acoperire Pokédex",
-    "paragraph1": "Importă/Exportă fișiere Pokédex CSV proprii pentru a vedea nivelul de acoperire pentru diferiți Pokémoni. Creează un fișier CSV modificat, cu rangul Pokémon OU, sau chiar creează-ți propriul fișier de la început.",
-    "paragraph2": "Datele CSV sunt încărcate după numele antentului coloanei, nu după ordinea coloanei, așa că poți adăuga sau re-organiza coloanele așa cum dorești (ex. poți adăuga o coloană \"rang\", sau o coloană \"note\").",
-    "paragraph3": "Fișierele CSV pot fi editate cu Google Sheets, Microsoft Excel, OpenOffice, LibreOffice, Notepad și multe altele.",
-    "csvHeaders": {
-      "number": "Număr",
-      "name": "Nume",
-      "type1": "Tip 1",
-      "type2": "Tip 2",
-      "type3": "Tip 3"
-    },
-    "export": {
-      "button": "Exportează",
-      "description": "Exporteaza Pokémonul implicit spre un fișier CSV"
-    },
-    "import": {
-      "button": "Importă",
-      "description": "Importă un fișier CSV editat de Pokédex"
-    },
-    "reset": {
-      "button": "Resetează",
-      "description": "Resetează Pokedéx-ul la modul implicit"
-    },
-    "filename": "PKMN.help tip coverage.csv",
-    "status": {
-      "imported": "Importat {{ n }} forme de Pokémon de la „{{ file }}”",
-      "exported": "Forme de Pokémoni implicite exportate",
-      "reset": "Încarcă forme de Pokémon implicit",
-      "errored": "Eroare la încărcarea CSV. Nu schimbați numele antetului."
-    }
+    "defense": "Protecție"
   },
   "defense": {
-    "chooseTypes": "Alege tipuri",
-    "chooseAbility": "Alege abilitatea",
-    "chooseTeraType": "Alege abilitatea tera",
-    "abilityNames": {
-      "none": "Niciuna",
-      "tinted_lens": "Tinted Lens",
-      "scrappy": "Scrappy",
-      "tera_shell": "Tera Shell",
-      "filter": "Filter",
-      "wonder_guard": "Wonder Guard",
-      "delta_stream": "Delta Stream",
-      "fluffy": "Fluffy",
-      "purifying_salt": "Purifying Salt",
-      "heatproof": "Heatproof",
-      "water_bubble": "Water Bubble",
-      "thick_fat": "Thick Fat",
-      "earth_eater": "Earth Eater",
-      "levitate": "Levitate",
-      "flash_fire": "Flash Fire",
-      "well_baked_body": "Well-Baked Body",
-      "dry_skin": "Dry Skin",
-      "storm_drain": "Storm Drain",
-      "water_absorb": "Water Absorb",
-      "sap_sipper": "Sap Sipper",
-      "lightning_rod": "Lightning Rod",
-      "motor_drive": "Motor Drive",
-      "volt_absorb": "Volt Absorb",
-      "primordial_sea": "Primordial Sea",
-      "desolate_land": "Desolate Land",
-      "solid_rock": "Piatră Solidă"
-    },
-    "mode": {
-      "solo": "Solo",
-      "team": "Echipă"
-    },
     "team": {
       "tableHeading": "Matchup counts",
-      "heading": "Editează echipa Pokémon",
-      "add": "Adaugă Pokémon",
-      "displayType": "Format Tabel",
-      "weak": "Slab",
-      "resist": "Rezistent",
-      "simple": "Simplu",
-      "complex": "Complex",
       "type": "Tip",
       "edit": "Editează",
       "remove": "Înlătură"
     }
   },
-  "pokedex": {
-    "search": {
-      "description": "Caută după nume, număr sau tipuri",
-      "help": "Ajutor",
-      "helpLong": "Ajutor, caută în Pokedex",
-      "notFound": "Niciun Pokémon gasit"
-    },
-    "cry": {
-      "text": "Sunetul Pokémon-ului"
-    },
-    "shiny": {
-      "text": "Strălucitor"
-    },
-    "pagination": {
-      "next": "Următoarea",
-      "nextLong": "Următoarea",
-      "previous": "Anterior",
-      "previousLong": "Anterior",
-      "firstLong": "Primul",
-      "lastLong": "Ultimul"
-    },
-    "stats": {
-      "hp": "HP",
-      "hpLong": "Hit Points",
-      "attack": "Atac",
-      "attackLong": "Atac",
-      "defense": "Protecție",
-      "defenseLong": "Protecție",
-      "specialAttack": "Atk. Sp.",
-      "specialAttackLong": "Atac Special",
-      "specialDefense": "Sp. Def.",
-      "specialDefenseLong": "Protecție Specială",
-      "speed": "Rapiditate",
-      "speedLong": "Rapiditate",
-      "total": "Total",
-      "totalLong": "Total"
-    }
-  },
-  "pokedexHelp": {
-    "searchByName": {
-      "heading": "Caută după nume",
-      "description": "Puteți căuta un Pokémon după nume. Dacă îți amintești doar o parte din numele Pokémon-ului, probabil că îl poate găsi pentru tine. Totuși, nu poate face față greșelilor de scriere acum."
-    },
-    "searchByNumber": {
-      "heading": "Caută după număr",
-      "description": "Caută după numărul de Pokedex național. Dacă vrei Bulbasaur, pune doar 1, nu #001."
-    },
-    "searchByType": {
-      "heading": "Caută după tip",
-      "description": "Iată câteva exemple despre cum să căutați după tip."
-    },
-    "searchExamples": {
-      "type": {
-        "query": "foc",
-        "description": "Căutați Pokémon care au Foc ca oricare dintre tipurile lor, sub orice formă (de exemplu, Charmander, Charizard, Rotom)."
-      },
-      "doubleType": {
-        "query": "apă / zburător",
-        "description": "Caută Pokémoni care sunt apă/ zburător ( de exemplu: Gyrados) sau zburător /apă (de exemplu: Cramorant)."
-      },
-      "singleType": {
-        "query": "iarbă / nimic",
-        "description": "Căutați Pokémon care sunt doar tip iarbă, fără al doilea tip (de exemplu, Tangela, Chikorita, Lilligant)."
-      }
-    }
-  },
   "more": {
-    "contact": {
-      "heading": "Contactează-mă",
-      "intro": "Bună, sunt <homepage>Sage</homepage> (ei/lor) și am creat Calculator tip Pokémon (PKMN.help).",
-      "email": "Trimite idei și mulțumiri la <email>pkmn@wavebeem.com</email>."
-    },
     "settings": {
-      "heading": "Setări",
       "language": {
         "label": "Limbă",
         "default": "Detectează limba automat",
@@ -198,19 +28,7 @@
           "dark": "Întunecat",
           "night": "Noapte"
         }
-      },
-      "typeCount": {
-        "label": "Numărul de tipuri",
-        "help": "Pokémon-ul poate avea trei tipuri simultan dacă este lovit cu Forest's Curse sau Trick-or-Treat. Al treilea câmp de tip este ascuns în mod implicit, deoarece este rar folosit.",
-        "values": {
-          "2": "Două tipuri (2)",
-          "3": "Trei tipuri (3)"
-        }
       }
-    },
-    "changes": {
-      "heading": "Noutăți",
-      "description": "Vezi ce e nou în <changelog>changelog</changelog>."
     },
     "help": {
       "heading": "Ajutor",
@@ -219,47 +37,12 @@
         "button": "Resetare"
       }
     },
-    "privacy": {
-      "heading": "Intimitate",
-      "description": "Nu voi difuza niciodată reclame sau nu voi fura datele dumneavoastră personale. Folosesc <plausible>Plausible Analytics</plausible>, care este autofinanțat, independent, găzduit în UE și nu stochează niciun cookie pe computerul dvs."
-    },
-    "givingBack": {
-      "heading": "Arată-ți aprecierea",
-      "description": "Am petrecut o mulțime de ore îmbunătățind acest site. Dacă apreciezi ce am facut, te rog consideră să donezi către organizații de caritate care sprijină persoanele BIPOC și drepturile transgender."
-    },
-    "thanks": {
-      "heading": "Mulțumiri speciale",
-      "description": "Vezi toate persoanele care m-au ajutat să realizez acest website în <credits>credits</credits>."
-    },
     "openSource": {
-      "heading": "Open source",
-      "description": "Codul sursă este valabil pe <github>Github</github>."
+      "heading": "Open source"
     },
     "legalInfo": {
       "heading": "Informații legale"
     }
-  },
-  "types": {
-    "normal": "Normal",
-    "fighting": "Luptător",
-    "flying": "Zburător",
-    "poison": "Otrăvitor",
-    "ground": "Pamânt",
-    "rock": "Piatră",
-    "bug": "Insectă",
-    "ghost": "Fantomă",
-    "steel": "Oțel",
-    "fire": "Foc",
-    "water": "Apă",
-    "grass": "Iarbă",
-    "electric": "Electric",
-    "psychic": "Psihic",
-    "ice": "Gheață",
-    "dragon": "Dragon",
-    "dark": "Întuneric",
-    "fairy": "Zână",
-    "stellar": "Stellar",
-    "none": "Nimic"
   },
   "banners": {
     "updateReady": {

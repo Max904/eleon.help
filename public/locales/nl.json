@@ -1,175 +1,18 @@
 {
-  "title": "Pokémon Type Rekenmachine",
   "navigation": {
     "offense": "Offensief",
-    "defense": "Defensief",
-    "pokedex": "Pokédex"
-  },
-  "offense": {
-    "chooseTypes": "Kies Types",
-    "coverage": {
-      "heading": "Pokédex overschaduwing",
-      "edit": "Bewerk lijst"
-    },
-    "teraPokemon": "Tera Pokémon",
-    "coverageList": {
-      "empty": "Geen Pokémon gevonden of geen types geselecteerd"
-    }
-  },
-  "coverage": {
-    "heading": "Pokedexoverschaduwing",
-    "paragraph1": "Importeer/exporteer aangepaste Pokédex CSV-bestanden om overschaduwing te zien voor verschillende Pokémon. Maak een aangepast CSV-bestand met alleen de OU-niveau Pokémon, of maak je eigen Pokémon vanaf het begin.",
-    "paragraph2": "CSV data wordt geladen op kolomnaam, niet kolomvolgorde, je kan dus kolommen toevogen en verplaatsen als je dat wilt. (bijv. voeg een “niveau” kolom of een “notities” kolom toe).",
-    "paragraph3": "CSV-bestanden kunnen worden bewerkt met Google Sheets, Microsoft Excel, OpenOffice, LibreOffice, Notepad, en meer.",
-    "csvHeaders": {
-      "number": "Nummer",
-      "name": "Naam",
-      "type1": "Type 1",
-      "type2": "Type 2",
-      "type3": "Type 3"
-    },
-    "export": {
-      "button": "Exporteren",
-      "description": "Exporteer de normale Pokédex naar een CSV-bestand."
-    },
-    "import": {
-      "button": "Importeren",
-      "description": "Importeer een bewerkt Pokédex CSV-Bestand."
-    },
-    "reset": {
-      "button": "Reset",
-      "description": "Reset naar de normale Pokédex"
-    },
-    "filename": "PKMN.help type overschaduwing.csv",
-    "status": {
-      "imported": "{{ n }} Pokémon vormen geïmporteerd vanaf “{{ file }}”",
-      "exported": "Geëxporteerde standaard Pokémonvormen",
-      "reset": "Geladen standaard Pokémonvormen",
-      "errored": "Error met het laden van CSV. Verander kopnamen niet."
-    }
+    "defense": "Defensief"
   },
   "defense": {
-    "chooseAbility": "Kies vaardigheid",
-    "chooseTeraType": "Kies tera type",
-    "abilityNames": {
-      "none": "Geen",
-      "tera_shell": "Tera Shell",
-      "filter": "Filter",
-      "wonder_guard": "Wonder Guard",
-      "delta_stream": "Delta Stream",
-      "fluffy": "Fluffy",
-      "purifying_salt": "Purifying Salt",
-      "heatproof": "Heatproof",
-      "water_bubble": "Water Bubble",
-      "thick_fat": "Thick Fat",
-      "earth_eater": "Earth Eater",
-      "levitate": "Levitate",
-      "flash_fire": "Flash Fire",
-      "well_baked_body": "Well-Baked Body",
-      "dry_skin": "Dry Skin",
-      "storm_drain": "Storm Drain",
-      "water_absorb": "Water Absorb",
-      "sap_sipper": "Sap Sipper",
-      "lightning_rod": "Lightning Rod",
-      "motor_drive": "Motor Drive",
-      "volt_absorb": "Volt Absorb",
-      "primordial_sea": "Primordial Sea",
-      "desolate_land": "Desolate Land",
-      "solid_rock": "Solid Rock"
-    },
-    "mode": {
-      "solo": "Solo",
-      "team": "Team"
-    },
     "team": {
       "tableHeading": "Wedstrijdtelling",
-      "heading": "Bewerk Pokémon team",
-      "add": "Voeg Pokémon toe",
-      "displayType": "Tabelformaat",
-      "weak": "Zwak",
-      "resist": "Weerstand",
-      "simple": "Simpel",
-      "complex": "Complex",
       "type": "Type",
       "edit": "Bewerk",
       "remove": "Verwijder"
-    },
-    "chooseTypes": "Kies Types"
-  },
-  "pokedex": {
-    "search": {
-      "description": "Zoek op naam, nummer of types",
-      "help": "Hulp",
-      "helpLong": "Hulp, doorzoek Pokédex",
-      "notFound": "Geen Pokémon gevonden"
-    },
-    "cry": {
-      "text": "Stem"
-    },
-    "shiny": {
-      "text": "Shiny"
-    },
-    "pagination": {
-      "next": "Volgende",
-      "nextLong": "Volgende",
-      "previous": "Vorige",
-      "previousLong": "Vorige",
-      "firstLong": "Eerste",
-      "lastLong": "Laatste"
-    },
-    "stats": {
-      "hp": "GP",
-      "hpLong": "Gezondheidspunten",
-      "attack": "Aanval",
-      "attackLong": "Aanval",
-      "defense": "Verdediging",
-      "defenseLong": "Verdediging",
-      "specialAttack": "Sp. Aanval",
-      "specialAttackLong": "Speciale Aanval",
-      "specialDefense": "Sp. Verdediging",
-      "specialDefenseLong": "Speciale Verdediging",
-      "speed": "Snelheid",
-      "speedLong": "Snelheid",
-      "total": "Totaal",
-      "totalLong": "Totaal"
-    }
-  },
-  "pokedexHelp": {
-    "searchByName": {
-      "heading": "Zoeken op naam",
-      "description": "Je kan zoeken op een Pokémon bij naam. Als je alleen een gedeelte herinnert van de Pokémonnaam, kan hij het waarschijnlijk nog steeds vinden voor je. Hij kan alleen nog niet goed omgaan met typfouten."
-    },
-    "searchByNumber": {
-      "heading": "Zoeken op nummer",
-      "description": "Zoek op nationaal dex nummer. Als je Bulbasaur wilt, typ gewoon 1, niet #001"
-    },
-    "searchByType": {
-      "heading": "Zoeken op type",
-      "description": "Hier zijn een paar voorbeelden van hoe je zoekt op type."
-    },
-    "searchExamples": {
-      "type": {
-        "query": "vuur",
-        "description": "Zoekt op Pokémon die vuur als ten minste één van de types hebben in ten minste één van zijn vorm (bijv. Charmander, Charizard of Rotom)."
-      },
-      "doubleType": {
-        "query": "water vliegend",
-        "description": "Zoekt op Pokémon die òf water/vliegend (zoals Gyarados) of vliegend/water (zoals Cramorant) zijn."
-      },
-      "singleType": {
-        "query": "gras geen",
-        "description": "Zoekt op Pokémon die alleen gras type zijn, geen 2e type (bijv. Tangela, Chikorita, Lilligant)."
-      }
     }
   },
   "more": {
-    "contact": {
-      "heading": "Neem contact met mij op",
-      "intro": "Hoi, ik ben <homepage>Sage</homepage> (die/hen), en ik heb de Pokémon Type Rekenmachine gemaakt (PKMN.help).",
-      "email": "E-mail alsjeblieft je gedachtes en bedankjes naar <email>pkmn@wavebeem.com</email>."
-    },
     "settings": {
-      "heading": "Instellingen",
       "language": {
         "label": "Taal",
         "default": "Automatisch taal detecteren",
@@ -184,19 +27,7 @@
           "light": "Licht",
           "dark": "Donker"
         }
-      },
-      "typeCount": {
-        "label": "Aantal types",
-        "help": "Pokémon kunnen tijdelijk drie types tegelijkertijd hebben als ze zijn geraakt met Forests’s Curse of Trick-or-Treat. Het derde typeveld is standaard verstopt aangezien hij maar heel af en toe wordt gebruikt.",
-        "values": {
-          "2": "Twee types (2)",
-          "3": "Drie types (3)"
-        }
       }
-    },
-    "changes": {
-      "heading": "Wat is nieuw",
-      "description": "Kijk wat er nieuw is in de <changelog>changelog</changelog>"
     },
     "help": {
       "heading": "Hulp",
@@ -205,46 +36,12 @@
         "button": "Reset"
       }
     },
-    "privacy": {
-      "heading": "Privacy",
-      "description": "Ik zal nooit advertenties laten zien of je persoonlijke data gebruiken. Ik gebruik <plausible>Plausible Analytics</plausible>, dat zelf-gefinancieerd, onafhankelijk en gehost is in Europa, en slaat geen cookies op in je computer."
-    },
-    "givingBack": {
-      "heading": "Waardering",
-      "description": "Er zitten ontelbaar veel uren in het verbeteren van deze website. Als je waardeert wat ik heb gemaakt, alsjeblieft overweeg iets te doneren aan liefdadigheden die BIPOC en transgenderrechten ondersteunen."
-    },
-    "thanks": {
-      "heading": "Speciale dank"
-    },
     "openSource": {
-      "heading": "Open source",
-      "description": "Broncode is verkrijgbaar op <github>GitHub</github>"
+      "heading": "Open source"
     },
     "legalInfo": {
       "heading": "Legale info"
     }
-  },
-  "types": {
-    "normal": "Normaal",
-    "fighting": "Vechtend",
-    "flying": "Vliegend",
-    "poison": "Gif",
-    "ground": "Grond",
-    "rock": "Rots",
-    "bug": "Insect",
-    "ghost": "Geest",
-    "steel": "Staal",
-    "fire": "Vuur",
-    "water": "Water",
-    "grass": "Gras",
-    "electric": "Elektrisch",
-    "psychic": "Psychisch",
-    "ice": "IJs",
-    "dragon": "Draak",
-    "dark": "Duister",
-    "fairy": "Fee",
-    "stellar": "Stellar",
-    "none": "Geen"
   },
   "banners": {
     "updateReady": {

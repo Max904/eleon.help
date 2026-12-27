@@ -1,5 +1,5 @@
 import { Str } from "../components/Str";
-import { ReactNode, useState } from "react";
+import { ReactNode } from "react";
 import { Trans, useTranslation } from "react-i18next";
 import { Button } from "../components/Button";
 import { Card } from "../components/Card";
@@ -9,20 +9,14 @@ import { Flex } from "../components/Flex";
 import { useAppContext } from "../hooks/useAppContext";
 import { resetApp } from "../misc/resetApp";
 import { FancyLink } from "../components/FancyLink";
-import { IconReset, IconRandom } from "../components/icons";
+import { IconReset } from "../components/icons";
 import { PageTitle } from "../components/PageTitle";
-import { Pokemon } from "../misc/data-types";
 import styles from "./ScreenAbout.module.css";
-import { randomItem } from "../misc/random";
-import { MonsterImage } from "../components/MonsterImage";
 
 export function ScreenAbout(): ReactNode {
-  const { needsAppUpdate, updateApp, allPokemon } = useAppContext();
+  const { needsAppUpdate, updateApp } = useAppContext();
   const { t } = useTranslation();
   const year = new Date().getFullYear();
-
-  const [easterEgg, setEasterEgg] = useState<Pokemon>();
-  const [easterEggLoadedID, setEasterEggLoadedID] = useState("");
 
   return (
     <main className="center content-wide">
@@ -54,6 +48,7 @@ export function ScreenAbout(): ReactNode {
               </Card>
             </div>
           )}
+
           <Section
             heading={
               <FancyText tag="h2" fontWeight="medium">
@@ -69,44 +64,9 @@ export function ScreenAbout(): ReactNode {
                 }}
               />
             </FancyText>
-
             <FancyText tag="p">
-              <Trans
-                i18nKey="more.contact.email"
-                components={{
-                  email: <FancyLink to="mailto:pkmn@wavebeem.com" />,
-                }}
-              />
-            </FancyText>
-          </Section>
-
-          <Section
-            heading={
-              <FancyText inline tag="h2" fontSize="xlarge" fontWeight="medium">
-                Translation <span aria-hidden="true">🌎</span>
-              </FancyText>
-            }
-          >
-            <FancyText tag="p">
-              Please <FancyLink to="/translation/">help me translate</FancyLink>{" "}
-              this site.
-            </FancyText>
-          </Section>
-
-          <Section
-            heading={
-              <FancyText inline tag="h2" fontSize="xlarge" fontWeight="medium">
-                <Str id="more.changes.heading" />
-              </FancyText>
-            }
-          >
-            <FancyText tag="p">
-              <Trans
-                i18nKey="more.changes.description"
-                components={{
-                  changelog: <FancyLink to="/changelog/" reloadDocument />,
-                }}
-              />
+              The 17-type Eleons matchup chart is based on the community chart
+              by Brumblin (&copy; Brumblin).
             </FancyText>
           </Section>
 
@@ -128,52 +88,6 @@ export function ScreenAbout(): ReactNode {
                 <Str id="more.help.serviceWorker.description" />
               </FancyText>
             </Flex>
-          </Section>
-
-          <Section
-            heading={
-              <FancyText inline tag="h2" fontSize="xlarge" fontWeight="medium">
-                <Str id="more.privacy.heading" />
-              </FancyText>
-            }
-          >
-            <FancyText tag="p">
-              <Trans
-                i18nKey="more.privacy.description"
-                components={{
-                  plausible: <FancyLink to="https://plausible.io/pkmn.help" />,
-                }}
-              />
-            </FancyText>
-          </Section>
-
-          <Section
-            heading={
-              <FancyText inline tag="h2" fontSize="xlarge" fontWeight="medium">
-                <Str id="more.givingBack.heading" />
-              </FancyText>
-            }
-          >
-            <FancyText tag="p">
-              <Str id="more.givingBack.description" />
-            </FancyText>
-          </Section>
-
-          <Section
-            heading={
-              <FancyText inline tag="h2" fontSize="xlarge" fontWeight="medium">
-                <Str id="more.thanks.heading" />
-              </FancyText>
-            }
-          >
-            <FancyText tag="p">
-              <Trans
-                i18nKey="more.thanks.description"
-                components={{
-                  credits: <FancyLink to="/credits/" reloadDocument />,
-                }}
-              />
-            </FancyText>
           </Section>
 
           <Section
@@ -204,23 +118,24 @@ export function ScreenAbout(): ReactNode {
           >
             <Flex direction="column" gap="large">
               <FancyText tag="p">
-                Pokémon &copy; 2002&ndash;{year} Pokémon. &copy; 1995&ndash;
-                {year} Nintendo/Creatures Inc./GAME FREAK inc. &trade;, &reg;
-                and Pokémon character names are trademarks of Nintendo.
+                This is an unofficial fan-made type calculator for the Roblox
+                game Eleons. It is not affiliated with or endorsed by Roblox
+                Corporation or the creators of Eleons.
               </FancyText>
 
               <FancyText tag="p">
-                No copyright or trademark infringement is intended in using
-                Pokémon content on this page.
+                Eleons type chart &copy; Brumblin. Original PKMN.help site
+                &copy; 2013&ndash;{year}{" "}
+                <FancyLink to="https://www.wavebeem.com">wavebeem</FancyLink>.
               </FancyText>
 
               <FancyText tag="p">
-                Pokédex data is from {}
-                <FancyLink to="https://pokeapi.co/">PokéAPI</FancyLink>.
+                Eleons is a trademark of its respective owners. No copyright or
+                trademark infringement is intended.
               </FancyText>
 
               <FancyText tag="p">
-                This site uses the Roboto font, licensed under the {}
+                This site uses the Roboto font, licensed under the{" "}
                 <FancyLink to="https://www.apache.org/licenses/LICENSE-2.0">
                   Apache License 2.0
                 </FancyLink>
@@ -228,50 +143,14 @@ export function ScreenAbout(): ReactNode {
               </FancyText>
 
               <FancyText tag="p">
-                This site also uses these {}
+                This site also uses these{" "}
                 <FancyLink to="/licenses/" reloadDocument>
                   open source packages
                 </FancyLink>
                 .
               </FancyText>
-
-              <FancyText tag="p">
-                PKMN.help &copy; 2013&ndash;{year} {}
-                <FancyLink to="https://www.wavebeem.com">wavebeem</FancyLink>.
-              </FancyText>
             </Flex>
           </Section>
-
-          {easterEgg && (
-            <div
-              className={styles.easterEgg}
-              data-animate={easterEggLoadedID === easterEgg.id}
-            >
-              <MonsterImage
-                pokemonID={easterEgg.id}
-                onLoad={({ pokemonID }) => {
-                  setEasterEggLoadedID(pokemonID);
-                }}
-              />
-            </div>
-          )}
-
-          <Flex>
-            <Button
-              variant="filled"
-              onClick={(event) => {
-                event.preventDefault();
-                const pkmn = randomItem(allPokemon);
-                if (!pkmn) {
-                  return;
-                }
-                setEasterEgg(pkmn);
-              }}
-            >
-              <IconRandom size={24} />
-              <Str id="about.easterEgg.button" />
-            </Button>
-          </Flex>
         </Flex>
       </Flex>
     </main>

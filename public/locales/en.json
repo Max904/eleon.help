@@ -1,9 +1,8 @@
 {
-  "title": "Pokémon Type Calculator",
+  "title": "Eleon Type Calculator",
   "navigation": {
     "offense": "Attack",
     "defense": "Defense",
-    "pokedex": "Pokédex",
     "other": "Other",
     "settings": "Settings",
     "about": "About",
@@ -27,197 +26,29 @@
       "types": {
         "heading": "Matchup types"
       }
-    },
-    "abilities": {
-      "choose": "Choose abilities"
-    },
-    "specialMoves": {
-      "choose": "Choose special moves",
-      "names": {
-        "freeze-dry": "Freeze-Dry",
-        "thousand_arrows": "Thousand Arrows",
-        "flying_press": "Flying Press"
-      }
-    },
-    "coverage": {
-      "heading": "Pokédex coverage",
-      "edit": "Edit list"
-    },
-    "teraPokemon": "Tera Pokémon",
-    "coverageList": {
-      "empty": "No Pokémon found or no types selected"
-    }
-  },
-  "coverage": {
-    "heading": "Pokédex coverage",
-    "paragraph1": "Import/export custom Pokédex CSV files to see coverage for different Pokémon. Create a custom CSV file with just the OU tier Pokémon, or even create your own Pokémon from scratch.",
-    "paragraph2": "CSV data is loaded by column header name, not column order, so you can add or re-order columns if you want (e.g. add a “tier” column, or a “notes” column).",
-    "paragraph3": "CSV files can be edited with Google Sheets, LibreOffice, and more.",
-    "csvHeaders": {
-      "number": "Number",
-      "name": "Name",
-      "type1": "Type 1",
-      "type2": "Type 2",
-      "type3": "Type 3"
-    },
-    "export": {
-      "button": "Export",
-      "description": "Export the default Pokédex to a CSV file"
-    },
-    "import": {
-      "button": "Import",
-      "description": "Import an edited Pokédex CSV file"
-    },
-    "reset": {
-      "button": "Reset",
-      "description": "Reset to the default Pokédex"
-    },
-    "filename": "PKMN.help type coverage.csv",
-    "status": {
-      "imported": "Imported {{ n }} Pokémon forms from “{{ file }}”",
-      "exported": "Exported default Pokémon forms",
-      "reset": "Loaded default Pokémon forms",
-      "errored": "Error loading CSV. Don't change header names."
     }
   },
   "defense": {
-    "chooseTypes": "Choose defending Pokémon types",
-    "chooseAbility": "Choose ability",
-    "chooseTeraType": "Choose tera type",
-    "abilityNames": {
-      "none": "None",
-      "tinted_lens": "Tinted Lens",
-      "scrappy": "Scrappy",
-      "tera_shell": "Tera Shell",
-      "filter": "Filter",
-      "wonder_guard": "Wonder Guard",
-      "delta_stream": "Delta Stream",
-      "fluffy": "Fluffy",
-      "purifying_salt": "Purifying Salt",
-      "heatproof": "Heatproof",
-      "water_bubble": "Water Bubble",
-      "thick_fat": "Thick Fat",
-      "earth_eater": "Earth Eater",
-      "levitate": "Levitate",
-      "flash_fire": "Flash Fire",
-      "well_baked_body": "Well-Baked Body",
-      "dry_skin": "Dry Skin",
-      "storm_drain": "Storm Drain",
-      "water_absorb": "Water Absorb",
-      "sap_sipper": "Sap Sipper",
-      "lightning_rod": "Lightning Rod",
-      "motor_drive": "Motor Drive",
-      "volt_absorb": "Volt Absorb",
-      "primordial_sea": "Primordial Sea",
-      "desolate_land": "Desolate Land",
-      "solid_rock": "Solid Rock",
-      "prism_armor": "Prism Armor"
-    },
+    "chooseTypes": "Choose defending Eleon types",
     "mode": {
       "solo": "Solo defense",
       "team": "Team defense"
     },
     "team": {
       "tableHeading": "Matchup counts",
-      "heading": "Edit Pokémon team",
-      "add": "Add Pokémon",
-      "displayType": "Table format",
-      "weak": "Weak",
-      "resist": "Resist",
-      "simple": "Simple",
-      "complex": "Complex",
+      "heading": "Edit team",
+      "add": "Add Eleon",
       "type": "Type",
       "edit": "Edit",
       "remove": "Remove"
     }
   },
-  "pokedex": {
-    "search": {
-      "description": "Search by name, number, or types",
-      "help": "Help",
-      "helpLong": "Help, search Pokédex",
-      "notFound": "No Pokémon found"
-    },
-    "cry": {
-      "text": "Cry"
-    },
-    "shiny": {
-      "text": "Shiny"
-    },
-    "gender": {
-      "text": "Gender"
-    },
-    "pagination": {
-      "next": "Next",
-      "nextLong": "Next",
-      "previous": "Prev",
-      "previousLong": "Previous",
-      "firstLong": "First",
-      "lastLong": "Last"
-    },
-    "sorting": {
-      "sortBy": "Sort by",
-      "auto": "Auto"
-    },
-    "stats": {
-      "hp": "HP",
-      "hpLong": "Hit Points",
-      "attack": "Attack",
-      "attackLong": "Attack",
-      "defense": "Defense",
-      "defenseLong": "Defense",
-      "specialAttack": "Sp. Atk.",
-      "specialAttackLong": "Special Attack",
-      "specialDefense": "Sp. Def.",
-      "specialDefenseLong": "Special Defense",
-      "speed": "Speed",
-      "speedLong": "Speed",
-      "total": "Total",
-      "totalLong": "Total"
-    }
-  },
-  "pokedexHelp": {
-    "title": "Pokédex help",
-    "searchByName": {
-      "heading": "Search by name",
-      "description": "You can search for a Pokémon by name. If you only remember part of the Pokémon's name, It can still probably find it for you. It can't deal with typos right now though."
-    },
-    "searchByNumber": {
-      "heading": "Search by number",
-      "description": "Search by national dex number. If you want Bulbasaur, type 1, #1, 001, #0001, etc."
-    },
-    "searchByType": {
-      "heading": "Search by type",
-      "description": "Here are a few examples of how to search by type."
-    },
-    "searchExamples": {
-      "type": {
-        "query": "fire",
-        "description": "Search for Pokémon that have Fire as either of their types in any form (e.g. Charmander, Charizard, Rotom)."
-      },
-      "doubleType": {
-        "query": "water flying",
-        "description": "Search for Pokémon that are either Water/Flying (e.g. Gyarados) or Flying/Water (e.g. Cramorant)."
-      },
-      "singleType": {
-        "query": "grass none",
-        "description": "Search for Pokémon that are only Grass type, no 2nd type (e.g. Tangela, Chikorita, Lilligant)."
-      }
-    }
-  },
-  "about": {
-    "easterEgg": {
-      "button": "Show random Pokémon"
-    }
-  },
   "more": {
     "contact": {
-      "heading": "Contact me",
-      "intro": "Hi, I'm <homepage>Sage</homepage> (they/them), the creator of PKMN.help (Pokémon Type Calculator).",
-      "email": "Please email your thoughts and thanks to <email>pkmn@wavebeem.com</email>. I'm just one person spending my free time making this site, so please be kind. I read every email and value your honest feedback."
+      "heading": "About this calculator",
+      "intro": "This is a type effectiveness calculator for the Roblox game Eleons. It is an unofficial fan-made tool adapted from <homepage>PKMN.help</homepage> by Sage Fennel."
     },
     "settings": {
-      "heading": "Settings",
       "language": {
         "label": "Language",
         "default": "Auto detect language",
@@ -233,34 +64,7 @@
           "dark": "Dark",
           "night": "Night"
         }
-      },
-      "versionGroup": {
-        "label": "Pokédex",
-        "help": "Controls available Pokémon and types.",
-        "values": {
-          "all": "National Pokédex"
-        }
-      },
-      "typeCount": {
-        "label": "Number of types",
-        "help": "Pokémon can briefly have three types at once if hit with Forest’s Curse or Trick-or-Treat. The third type field is hidden by default since it is rarely used.",
-        "values": {
-          "2": "Two types (2)",
-          "3": "Three types (3)"
-        }
-      },
-      "battleVariant": {
-        "label": "Battle variant",
-        "help": "During an Inverse Battle, type matchups are reversed and no type is immune to any other type.",
-        "values": {
-          "regular": "Regular",
-          "inverse_battle": "Inverse Battle"
-        }
       }
-    },
-    "changes": {
-      "heading": "What’s new",
-      "description": "See what’s new in the <changelog>changelog</changelog>."
     },
     "help": {
       "heading": "Help",
@@ -269,46 +73,32 @@
         "button": "Reset"
       }
     },
-    "privacy": {
-      "heading": "Privacy",
-      "description": "I will never run ads or steal your personal data. I use <plausible>Plausible Analytics</plausible>, which is self-funded, independent, hosted in the EU, and doesn't store any cookies on your computer."
-    },
-    "givingBack": {
-      "heading": "Showing appreciation",
-      "description": "I have spent countless hours improving this site. If you appreciate what I've made, please consider donating to charities that support racial justice and transgender rights."
-    },
-    "thanks": {
-      "heading": "Credits",
-      "description": "See everyone who's helped make this website in the <credits>credits</credits>."
-    },
     "openSource": {
       "heading": "Open source",
-      "description": "Source code is available on <github>GitHub</github>."
+      "description": "This calculator is adapted from the open source <github>PKMN.help</github> project by Sage Fennel."
     },
     "legalInfo": {
       "heading": "Legal info"
     }
   },
   "types": {
-    "normal": "Normal",
-    "fighting": "Fighting",
-    "flying": "Flying",
-    "poison": "Poison",
-    "ground": "Ground",
-    "rock": "Rock",
+    "air": "Air",
+    "basic": "Basic",
     "bug": "Bug",
-    "ghost": "Ghost",
-    "steel": "Steel",
-    "fire": "Fire",
-    "water": "Water",
-    "grass": "Grass",
-    "electric": "Electric",
-    "psychic": "Psychic",
-    "ice": "Ice",
-    "dragon": "Dragon",
     "dark": "Dark",
+    "earth": "Earth",
+    "electric": "Electric",
     "fairy": "Fairy",
-    "stellar": "Stellar",
+    "fire": "Fire",
+    "flora": "Flora",
+    "frost": "Frost",
+    "martial": "Martial",
+    "metal": "Metal",
+    "mystic": "Mystic",
+    "psychic": "Psychic",
+    "soul": "Soul",
+    "toxic": "Toxic",
+    "water": "Water",
     "none": "None"
   },
   "banners": {

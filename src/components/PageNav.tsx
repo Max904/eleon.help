@@ -11,7 +11,6 @@ import {
   IconDefenseTeam,
   IconOffenseDual,
   IconOffenseSingle,
-  IconPokedex,
   IconSettings,
 } from "./icons";
 
@@ -102,12 +101,6 @@ export function PageNav({ position }: PageNavProps): ReactNode {
       >
         <Str id="navigation.other" />
       </FancyText>
-      <NavLink onClick={onNavLinkClick} className={tabClass} end to="/pokedex/">
-        <IconPokedex size={24} />
-        <span className={styles.label}>
-          <Str id="navigation.pokedex" />
-        </span>
-      </NavLink>
       <NavLink
         onClick={onNavLinkClick}
         className={tabClass}

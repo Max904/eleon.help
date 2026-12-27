@@ -27,6 +27,14 @@ export default defineConfig((env) => {
     },
     build: {
       sourcemap: true,
+      // Type symbols are applied through CSS masks, which are governed by the
+      // page's `img-src 'self'` CSP. Emit them as real same-origin files rather
+      // than letting Vite inline them as `data:` URLs, which the CSP blocks.
+      assetsInlineLimit(filePath) {
+        if (filePath.replaceAll("\\", "/").includes("/src/assets/types/")) {
+          return false;
+        }
+      },
       rollupOptions: {
         output: {
           // Group all third-party code into one chunk with a content hash that
@@ -63,9 +71,9 @@ export default defineConfig((env) => {
         registerType: "prompt",
         // https://web.dev/learn/pwa/web-app-manifest
         manifest: {
-          name: "PKMN.help",
-          short_name: "PKMN.help",
-          description: "Pokémon Type Calculator",
+          name: "eleon.help",
+          short_name: "Eleon.help",
+          description: "Eleons Type Calculator",
           lang: "en",
           id: "/",
           start_url: "/",
@@ -95,7 +103,6 @@ export default defineConfig((env) => {
         // These files are downloaded in the background automatically on first
         // page load and stored in the service worker cache.
         includeAssets: [
-          "data-pkmn.json",
           "locales/*.json",
           "app-logo.svg",
           "app-icon-regular-*.png",
@@ -103,6 +110,9 @@ export default defineConfig((env) => {
           "fonts/*.woff2",
         ],
         workbox: {
+          // The default glob only precaches JS/CSS/HTML. Include hashed PNGs
+          // so the type symbol masks are available offline too.
+          globPatterns: ["**/*.{js,css,html}", "assets/*.png"],
           navigateFallbackDenylist: [
             /^\/p\//,
             /^\/changelog\//,

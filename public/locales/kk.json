@@ -1,140 +1,10 @@
 {
-  "title": "Покемон Тип Калькуляторы",
   "navigation": {
     "offense": "Шабуыл",
-    "defense": "Қорғаныс",
-    "pokedex": "Покедекс"
-  },
-  "offense": {
-    "chooseTypes": "Типтер Таңдау"
-  },
-  "coverage": {
-    "heading": "Әлсіздік Қамтуы",
-    "paragraph1": "Өзіндік Покедекстің CSV файлдарын импорттау/экспорттау арқылы әртүрлі Покемондарға әлсіздік қамтуын көре аласыз. Тек қана OU деңгейіндегі Покемон бар немесе өзіңіз ойлап тапқан Покемоны бар CSV файлды жасаңыз.",
-    "paragraph2": "CSV деректері баған ретімен емес, баған тақырыбының аты бойынша жүктеледі, сондықтан қаласаңыз, бағандарды қосуға немесе ретін өзгертуге болады (мысалы, «деңгей» бағанын немесе «ескертпелер» бағанын қоса аласыз).",
-    "paragraph3": "CSV файлдарын Google Sheets, Microsoft Excel, OpenOffice, LibreOffice, Notepad секілді бағдарламалармен өңдей аласыз.",
-    "csvHeaders": {
-      "number": "Нөмір",
-      "name": "Аты",
-      "type1": "Тип 1",
-      "type2": "Тип 2",
-      "type3": "Тип 3"
-    },
-    "export": {
-      "button": "Экспорттау",
-      "description": "Бастапқы Покедексті CSV файлға экспорттау."
-    },
-    "import": {
-      "button": "Импорттау",
-      "description": "Өңделген Покедекстің CSV файлын импорттау."
-    },
-    "reset": {
-      "button": "Қалпына Келтіру",
-      "description": "Бастапқы Покедекске дейін қалпына келтіру."
-    },
-    "filename": "PKMN.help тип қамту.csv",
-    "status": {
-      "imported": "{{ n }} Покемон түрлері “{{ file }}” файлынан импортталды.",
-      "exported": "Бастапқы Покемон түрлері экспортталды.",
-      "reset": "Бастапқы Покемон түрлері жүктелді.",
-      "errored": "CSV жүктеу қатесі. Тақырып аттарын өзгертпеңіз."
-    }
-  },
-  "defense": {
-    "abilityNames": {
-      "filter": "Filter",
-      "tera_shell": "Tera Shell",
-      "wonder_guard": "Wonder Guard",
-      "delta_stream": "Delta Stream",
-      "fluffy": "Fluffy",
-      "purifying_salt": "Purifying Salt",
-      "heatproof": "Heatproof",
-      "water_bubble": "Water Bubble",
-      "thick_fat": "Thick Fat",
-      "earth_eater": "Earth Eater",
-      "levitate": "Levitate",
-      "flash_fire": "Flash Fire",
-      "well_baked_body": "Well-Baked Body",
-      "dry_skin": "Dry Skin",
-      "storm_drain": "Storm Drain",
-      "water_absorb": "Water Absorb",
-      "sap_sipper": "Sap Sipper",
-      "lightning_rod": "Lightning Rod",
-      "motor_drive": "Motor Drive",
-      "volt_absorb": "Volt Absorb",
-      "primordial_sea": "Primordial Sea",
-      "desolate_land": "Desolate Land"
-    },
-    "chooseTypes": "Типтер Таңдау"
-  },
-  "pokedex": {
-    "search": {
-      "description": "Аты, нөмірі немесе типы арқылы іздеу",
-      "help": "Көмек",
-      "helpLong": "Көмек, Покедекс іздеу",
-      "notFound": "Бірде-бір Покемон табылмады"
-    },
-    "pagination": {
-      "next": "Келесі",
-      "nextLong": "Келесі",
-      "previous": "Алд",
-      "previousLong": "Алдыңғы",
-      "firstLong": "Бірінші",
-      "lastLong": "Соңғы"
-    },
-    "stats": {
-      "hp": "ХП",
-      "hpLong": "Хит Пойнттар",
-      "attack": "Шабуыл",
-      "attackLong": "Шабуыл",
-      "defense": "Қорғаныс",
-      "defenseLong": "Қорғаныс",
-      "specialAttack": "Ар. Шбл.",
-      "specialAttackLong": "Арнайы Шабуыл",
-      "specialDefense": "Ар. Қрғ.",
-      "specialDefenseLong": "Арнайы Қорғаныс",
-      "speed": "Жылд.",
-      "speedLong": "Жылдамдық",
-      "total": "Жалпы",
-      "totalLong": "Жалпы"
-    }
-  },
-  "pokedexHelp": {
-    "searchByName": {
-      "heading": "Атымен іздеу",
-      "description": "Сіз Покемонды атымен іздей аласыз. Егер Покемон атының тек бір бөлігі ғана есіңізде болса, ол әлі де Покемонды табуы мүмкін. Бірақ, әзірге қателіктермен іздей алмайды."
-    },
-    "searchByNumber": {
-      "heading": "Нөмірмен іздеу",
-      "description": "Ұлттық декс нөмірімен іздеу. Егер Бульбазаврды тапқыңыз келсе, тек 1 деп теріңіз, #001 деп емес."
-    },
-    "searchByType": {
-      "heading": "Типі арқылы іздеу",
-      "description": "Мында тип арқылы іздеудің бірнеше мысалдары бар."
-    },
-    "searchExamples": {
-      "type": {
-        "query": "отты",
-        "description": "Отты типі екі типінің әлдебірі болатын Покемонды іздеу(мысалға Чармандер, Чаризард, Ротом)."
-      },
-      "doubleType": {
-        "query": "сулы ұшқыш",
-        "description": "Типі сулы/ұшқыш (мысалға Гиярадос) немесе ұшқыш/сулы (мысалға Краморант) болатын Покемонды іздеу."
-      },
-      "singleType": {
-        "query": "шөпті ештеңе",
-        "description": "Тек шөпті типі бар және екінші типі жоқ Покемонды іздеу (мысалға Танжелла, Чикорита, Лилигант)."
-      }
-    }
+    "defense": "Қорғаныс"
   },
   "more": {
-    "contact": {
-      "heading": "Менімен Байланысыңыз",
-      "intro": "Сәлем, мен <homepage>Sage</homepage> (ол/олар(they/them)), және мен Покемон Тип Калькуляторын жасадым(PKMN.help).",
-      "email": "Өтініш, өз ойларыңызды және рақметтеріңізді <email>pkmn@wavebeem.com</email> поштасына жіберіңіз."
-    },
     "settings": {
-      "heading": "Баптаулар",
       "language": {
         "label": "Тіл",
         "default": "Авто танылған тіл"
@@ -147,14 +17,6 @@
           "light": "Жарқын",
           "dark": "Қараңғы"
         }
-      },
-      "typeCount": {
-        "label": "Типтер саны",
-        "help": "Покемондар Forests's Curse немесе Trick-or-Treat-пен шабулданса шынында да үш типті болуы мүмкін. Үшінші тип бастапқыдан тығулы, себебі оны сирек қолданады.",
-        "values": {
-          "2": "Екі тип (2)",
-          "3": "Үш тип (3)"
-        }
       }
     },
     "help": {
@@ -164,51 +26,17 @@
         "button": "Қайта жүктеу"
       }
     },
-    "privacy": {
-      "heading": "Құпиялылық",
-      "description": "Мен ешқашан жарнама ойнатпаймын және жеке ақпаратыңызды ұрламаймын. Мен <plausible>Plausible Analytics</plausible> қолданамын, бұл сайт өзі қамтамасыз етілген, тәуелсіз, ЕО-да қосылған болып табылады және сіздің компьютеріңізде куки сақтамайды."
-    },
-    "givingBack": {
-      "heading": "Алғыс Білдіру",
-      "description": "Мен осы сайтты жақсартуға шексіз көп сағат жұмсадым. Егер сіз жасаған ісіме алғыс білдіргіңіз келсе, өтініш, BIPOC-ты және трансгендер құқықтарын қорғайтын қайырымдылық қорларына садақа беру туралы ойланыңыз."
-    },
-    "thanks": {
-      "heading": "Арнайы Алғыс"
-    },
     "openSource": {
-      "heading": "Ашық Дереккөз",
-      "description": "Дереккөз кодын <github>GitHub<github> сайтынан таба аласыз."
+      "heading": "Ашық Дереккөз"
     },
     "legalInfo": {
       "heading": "Заңды Ақпарат"
     }
-  },
-  "types": {
-    "normal": "Кәдімгі",
-    "fighting": "Жауынгер",
-    "flying": "Ұшатын",
-    "poison": "Улы",
-    "ground": "Жер",
-    "rock": "Тасты",
-    "bug": "Жәндікті",
-    "ghost": "Әруақ",
-    "steel": "Болатты",
-    "fire": "Отты",
-    "water": "Сулы",
-    "grass": "Шөпті",
-    "electric": "Электр",
-    "psychic": "Психо",
-    "ice": "Мұзды",
-    "dragon": "Айдаһар",
-    "dark": "Қараңғы",
-    "fairy": "Ғажайып",
-    "none": "Ешқай"
   },
   "banners": {
     "updateReady": {
       "description": "Жаңарту жүргізуге болады",
       "update": "Жаңарту"
     }
-  },
-  "general": {}
+  }
 }

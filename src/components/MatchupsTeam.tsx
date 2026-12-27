@@ -3,14 +3,12 @@ import { clsx } from "clsx";
 import { Fragment, ReactNode, useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
 import {
-  BattleVariant,
   effectivenessToMatchupKey,
   matchupFor,
   MatchupKey,
   matchupKeys,
 } from "../misc/data-matchups";
-import { AbilityName, Type, typesForVersionGroup } from "../misc/data-types";
-import { VersionGroup } from "../misc/data-version-groups";
+import { Type, types } from "../misc/data-types";
 import { useBrowserSize } from "../misc/useBrowserSize";
 import { Badge } from "./Badge";
 import { CollapsibleSection } from "./CollapsibleSection";
@@ -18,24 +16,13 @@ import { EffectivenessSymbol } from "./EffectivenessSymbol";
 import styles from "./MatchupsTeam.module.css";
 
 export interface MatchupsTeamProps {
-  battleVariant: BattleVariant;
-  versionGroup: VersionGroup;
   typesList: Type[][];
-  teraTypes: Type[];
-  abilityList: AbilityName[];
 }
 
-export function MatchupsTeam({
-  battleVariant,
-  versionGroup,
-  typesList,
-  teraTypes,
-  abilityList,
-}: MatchupsTeamProps): ReactNode {
+export function MatchupsTeam({ typesList }: MatchupsTeamProps): ReactNode {
   const { t } = useTranslation();
-  const generationTypes = typesForVersionGroup(versionGroup);
 
-  const rows = generationTypes.map((genType) => {
+  const rows = types.map((attackType) => {
     const counts: Record<MatchupKey, number> = {
       extremelyEffective: 0,
       superEffective: 0,
@@ -45,20 +32,15 @@ export function MatchupsTeam({
       hasNoEffect: 0,
     };
 
-    for (const [typeIndex, types] of typesList.entries()) {
+    for (const defenseTypes of typesList) {
       const eff = matchupFor({
-        battleVariant,
-        versionGroup,
-        defenseTypes: types,
-        offenseType: genType,
-        defenseTeraType: teraTypes[typeIndex],
-        abilityName: abilityList[typeIndex],
-        offenseAbilityName: "none",
+        defenseTypes,
+        offenseType: attackType,
       });
       counts[effectivenessToMatchupKey(eff)]++;
     }
 
-    return { type: genType, counts };
+    return { type: attackType, counts };
   });
 
   function updateScrollInfo(root: HTMLDivElement): void {

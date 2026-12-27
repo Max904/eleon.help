@@ -53,13 +53,10 @@ ${JSON.stringify(sessionStorage)}
   return (
     <div className={styles.root}>
       <div className={styles.content}>
-        <h1 className={styles.heading}>PKMN.help: Error</h1>
+        <h1 className={styles.heading}>eleon.help: Error</h1>
         <p>
-          Please copy the error message below and send it to{" "}
-          <a className={styles.link} href="mailto:pkmn@wavebeem.com">
-            pkmn@wavebeem.com
-          </a>
-          .
+          Please copy the error message below and share it with the developer
+          when reporting the issue.
         </p>
         <div className={styles.row}>
           <button

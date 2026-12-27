@@ -1,139 +1,30 @@
 Key,en,ko
-title,Pokémon Type Calculator,포켓몬 타입 계산기
+title,Eleon Type Calculator,
 navigation.offense,Attack,공격
 navigation.defense,Defense,방어
-navigation.pokedex,Pokédex,포켓몬 도감
 navigation.other,Other,기타
 navigation.settings,Settings,설정
 navigation.about,About,정보
 navigation.menu,Menu,메뉴
 navigation.close,Close,닫기
-offense.chooseTypes,Choose the type for each attack move,타입 선택
-offense.mode.combination,Dual-type attack,이중
-offense.mode.single,Single-type attack,단일
+offense.chooseTypes,Choose the type for each attack move,
+offense.mode.combination,Dual-type attack,
+offense.mode.single,Single-type attack,
 offense.matchups.summary.heading,Matchup summary,상성 개요
 offense.matchups.summary.combinations.heading,Combinations,조합 수
 offense.matchups.summary.combinations.empty,No types,타입 없음
 offense.matchups.types.heading,Matchup types,타입 상성
-offense.abilities.choose,Choose abilities,특성 선택
-offense.specialMoves.choose,Choose special moves,특별 상성 기술 선택
-offense.specialMoves.names.freeze-dry,Freeze-Dry,프리즈드라이
-offense.specialMoves.names.thousand_arrows,Thousand Arrows,사우전드애로
-offense.specialMoves.names.flying_press,Flying Press,플라잉프레스
-offense.coverage.heading,Pokédex coverage,포켓몬 도감과 비교하기
-offense.coverage.edit,Edit list,포켓몬 목록 편집
-offense.teraPokemon,Tera Pokémon,테라스탈 포켓몬
-offense.coverageList.empty,No Pokémon found or no types selected,포켓몬을 찾을 수 없거나 타입이 선택되지 않았습니다.
-coverage.heading,Pokédex coverage,비교할 포켓몬 목록
-coverage.paragraph1,"Import/export custom Pokédex CSV files to see coverage for different Pokémon. Create a custom CSV file with just the OU tier Pokémon, or even create your own Pokémon from scratch.",커스텀 Pokédex CSV 파일을 가져오거나 내보내서 다른 포켓몬에게의 공격 상성을 확인할 수 있습니다. OU 티어 포켓몬만으로 CSV 파일을 만들거나 처음부터 나만의 포켓몬을 만들 수도 있습니다.
-coverage.paragraph2,"CSV data is loaded by column header name, not column order, so you can add or re-order columns if you want (e.g. add a “tier” column, or a “notes” column).","CSV 데이터는 열 순서가 아닌 열 헤더 명칭으로 로드되므로 필요한 경우 열을 추가하거나 재정렬할 수 있습니다(예: ""티어"" 열 또는 ""메모"" 열 추가)."
-coverage.paragraph3,"CSV files can be edited with Google Sheets, LibreOffice, and more.","CSV 파일은 Google 스프레드시트, Microsoft Excel, OpenOffice, LibreOffice, 메모장 등으로 편집할 수 있습니다."
-coverage.csvHeaders.number,Number,숫자
-coverage.csvHeaders.name,Name,이름
-coverage.csvHeaders.type1,Type 1,첫 번째 타입
-coverage.csvHeaders.type2,Type 2,두 번째 타입
-coverage.csvHeaders.type3,Type 3,세 번째 타입
-coverage.export.button,Export,내보내기
-coverage.export.description,Export the default Pokédex to a CSV file,기본 포켓몬 도감을 CSV 파일로 내보냅니다.
-coverage.import.button,Import,가져오기
-coverage.import.description,Import an edited Pokédex CSV file,편집한 포켓몬 도감 CSV 파일을 가져옵니다.
-coverage.reset.button,Reset,초기화
-coverage.reset.description,Reset to the default Pokédex,기본 포켓몬 도감으로 초기화
-coverage.filename,PKMN.help type coverage.csv,PKMN.help type coverage.csv
-coverage.status.imported,Imported {{ n }} Pokémon forms from “{{ file }}”,"""{{ file }}"" 에서 가져온 {{ n }} 포켓몬의 모습"
-coverage.status.exported,Exported default Pokémon forms,내보낸 포켓몬의 기본 모습
-coverage.status.reset,Loaded default Pokémon forms,로드된 포켓몬의 기본 모습
-coverage.status.errored,Error loading CSV. Don't change header names.,CSV를 로드하는 중에 오류가 발생했습니다. 헤더 이름을 변경하지 마세요.
-defense.chooseTypes,Choose defending Pokémon types,타입 선택
-defense.chooseAbility,Choose ability,특성 선택
-defense.chooseTeraType,Choose tera type,테라스탈 타입 선택
-defense.abilityNames.none,None,없음
-defense.abilityNames.tinted_lens,Tinted Lens,색안경
-defense.abilityNames.scrappy,Scrappy,배짱
-defense.abilityNames.tera_shell,Tera Shell,테라셸
-defense.abilityNames.filter,Filter,필터
-defense.abilityNames.wonder_guard,Wonder Guard,불가사의부적
-defense.abilityNames.delta_stream,Delta Stream,델타스트림
-defense.abilityNames.fluffy,Fluffy,복슬복슬
-defense.abilityNames.purifying_salt,Purifying Salt,정화의소금
-defense.abilityNames.heatproof,Heatproof,내열
-defense.abilityNames.water_bubble,Water Bubble,수포
-defense.abilityNames.thick_fat,Thick Fat,두꺼운지방
-defense.abilityNames.earth_eater,Earth Eater,흙먹기
-defense.abilityNames.levitate,Levitate,부유
-defense.abilityNames.flash_fire,Flash Fire,타오르는불꽃
-defense.abilityNames.well_baked_body,Well-Baked Body,노릇노릇바디
-defense.abilityNames.dry_skin,Dry Skin,건조피부
-defense.abilityNames.storm_drain,Storm Drain,마중물
-defense.abilityNames.water_absorb,Water Absorb,저수
-defense.abilityNames.sap_sipper,Sap Sipper,흡수
-defense.abilityNames.lightning_rod,Lightning Rod,피뢰침
-defense.abilityNames.motor_drive,Motor Drive,전기엔진
-defense.abilityNames.volt_absorb,Volt Absorb,축전
-defense.abilityNames.primordial_sea,Primordial Sea,시작의바다
-defense.abilityNames.desolate_land,Desolate Land,끝의대지
-defense.abilityNames.solid_rock,Solid Rock,하드록
-defense.abilityNames.prism_armor,Prism Armor,프리즘아머
-defense.mode.solo,Solo defense,단독
-defense.mode.team,Team defense,팀
+defense.chooseTypes,Choose defending Eleon types,
+defense.mode.solo,Solo defense,
+defense.mode.team,Team defense,
 defense.team.tableHeading,Matchup counts,상성별 팀원 수
-defense.team.heading,Edit Pokémon team,팀 편집
-defense.team.add,Add Pokémon,포켓몬 추가
-defense.team.displayType,Table format,표 형식
-defense.team.weak,Weak,약점
-defense.team.resist,Resist,내성
-defense.team.simple,Simple,심플
-defense.team.complex,Complex,고급
+defense.team.heading,Edit team,
+defense.team.add,Add Eleon,
 defense.team.type,Type,타입
 defense.team.edit,Edit,편집
 defense.team.remove,Remove,제거
-pokedex.search.description,"Search by name, number, or types","이름, 번호 또는 타입으로 검색"
-pokedex.search.help,Help,도움말
-pokedex.search.helpLong,"Help, search Pokédex","도움말, 포켓몬 도감 검색"
-pokedex.search.notFound,No Pokémon found,포켓몬을 찾을 수 없습니다
-pokedex.cry.text,Cry,울음소리
-pokedex.shiny.text,Shiny,색이 다른 포켓몬
-pokedex.gender.text,Gender,성별
-pokedex.pagination.next,Next,다음
-pokedex.pagination.nextLong,Next,다음
-pokedex.pagination.previous,Prev,이전
-pokedex.pagination.previousLong,Previous,이전
-pokedex.pagination.firstLong,First,처음으로
-pokedex.pagination.lastLong,Last,끝으로
-pokedex.sorting.sortBy,Sort by,정렬 기준
-pokedex.sorting.auto,Auto,자동
-pokedex.stats.hp,HP,HP
-pokedex.stats.hpLong,Hit Points,HP
-pokedex.stats.attack,Attack,공격
-pokedex.stats.attackLong,Attack,공격
-pokedex.stats.defense,Defense,방어
-pokedex.stats.defenseLong,Defense,방어
-pokedex.stats.specialAttack,Sp. Atk.,특공
-pokedex.stats.specialAttackLong,Special Attack,특수공격
-pokedex.stats.specialDefense,Sp. Def.,특방
-pokedex.stats.specialDefenseLong,Special Defense,특수방어
-pokedex.stats.speed,Speed,스피드
-pokedex.stats.speedLong,Speed,스피드
-pokedex.stats.total,Total,총합
-pokedex.stats.totalLong,Total,총합
-pokedexHelp.title,Pokédex help,
-pokedexHelp.searchByName.heading,Search by name,이름으로 검색
-pokedexHelp.searchByName.description,"You can search for a Pokémon by name. If you only remember part of the Pokémon's name, It can still probably find it for you. It can't deal with typos right now though.",이름으로 포켓몬을 검색할 수 있습니다. 포켓몬 이름의 일부만 입력해도 찾을 수 있습니다. 다만 아직은 오타가 나면 찾기 어렵습니다.
-pokedexHelp.searchByNumber.heading,Search by number,번호로 검색
-pokedexHelp.searchByNumber.description,"Search by national dex number. If you want Bulbasaur, type 1, #1, 001, #0001, etc.",전국도감 번호로 검색하세요. 이상해씨를 찾는다면 #001이 아니라 1을 입력하세요.
-pokedexHelp.searchByType.heading,Search by type,타입별 검색
-pokedexHelp.searchByType.description,Here are a few examples of how to search by type.,다음은 타입별로 검색하는 방법에 대한 몇 가지 예시입니다.
-pokedexHelp.searchExamples.type.query,fire,불꽃
-pokedexHelp.searchExamples.type.description,"Search for Pokémon that have Fire as either of their types in any form (e.g. Charmander, Charizard, Rotom).","파이리, 리자몽, 로토무 등 어떤 형태로든 불꽃 타입을 가진 포켓몬을 찾습니다."
-pokedexHelp.searchExamples.doubleType.query,water flying,물 비행
-pokedexHelp.searchExamples.doubleType.description,Search for Pokémon that are either Water/Flying (e.g. Gyarados) or Flying/Water (e.g. Cramorant).,물/비행(예: 갸라도스) 또는 비행/물(예: 윽우지) 포켓몬을 검색합니다.
-pokedexHelp.searchExamples.singleType.query,grass none,풀 없음
-pokedexHelp.searchExamples.singleType.description,"Search for Pokémon that are only Grass type, no 2nd type (e.g. Tangela, Chikorita, Lilligant).","단일 풀 타입 포켓몬을 검색합니다.(예: 덩쿠리, 치코리타, 드레디어)."
-about.easterEgg.button,Show random Pokémon,랜덤 포켓몬 보기
-more.contact.heading,Contact me,문의
-more.contact.intro,"Hi, I'm <homepage>Sage</homepage> (they/them), the creator of PKMN.help (Pokémon Type Calculator).","안녕하세요, 저는 <homepage>Sage</homepage> (they/them으로 지칭해 주세요) 이고 Pokémon Type Calculator (PKMN.help)를 만들었습니다."
-more.contact.email,"Please email your thoughts and thanks to <email>pkmn@wavebeem.com</email>. I'm just one person spending my free time making this site, so please be kind. I read every email and value your honest feedback.",여러분의 생각과 감사를 <email>pkmn@wavebeem.com</email> 로 보내주세요.
-more.settings.heading,Settings,설정
+more.contact.heading,About this calculator,
+more.contact.intro,This is a type effectiveness calculator for the Roblox game Eleons. It is an unofficial fan-made tool adapted from <homepage>PKMN.help</homepage> by Sage Fennel.,
 more.settings.language.label,Language,언어
 more.settings.language.default,Auto detect language,언어 자동 감지
 more.settings.language.official,Official languages,공식 지원 언어
@@ -144,51 +35,30 @@ more.settings.theme.values.auto,System default,시스템 기본값
 more.settings.theme.values.light,Light,라이트 모드
 more.settings.theme.values.dark,Dark,다크 모드
 more.settings.theme.values.night,Night,야간 모드
-more.settings.versionGroup.label,Pokédex,포켓몬 도감
-more.settings.versionGroup.help,Controls available Pokémon and types.,사용되는 포켓몬과 타입들을 결정합니다.
-more.settings.versionGroup.values.all,National Pokédex,전국도감
-more.settings.typeCount.label,Number of types,타입 수
-more.settings.typeCount.help,Pokémon can briefly have three types at once if hit with Forest’s Curse or Trick-or-Treat. The third type field is hidden by default since it is rarely used.,포켓몬이 '숲의저주'나 '핼러윈'에 맞으면 잠시 동안 한 번에 세 개의 타입을 가질 수 있습니다. 세 번째 타입란은 거의 사용되지 않기 때문에 기본적으로 숨겨져 있습니다.
-more.settings.typeCount.values.2,Two types (2),두 타입 (2)
-more.settings.typeCount.values.3,Three types (3),세 타입 (3)
-more.settings.battleVariant.label,Battle variant,배틀 방식
-more.settings.battleVariant.help,"During an Inverse Battle, type matchups are reversed and no type is immune to any other type.",거꾸로 배틀에서는 타입 상성이 반대로 적용되며 어떤 타입도 다른 타입을 무효화 하지 않습니다.
-more.settings.battleVariant.values.regular,Regular,일반
-more.settings.battleVariant.values.inverse_battle,Inverse Battle,거꾸로 배틀
-more.changes.heading,What’s new,새로운 기능
-more.changes.description,See what’s new in the <changelog>changelog</changelog>.,<changelog>변경 로그</changelog> 에서 변경 사항을 볼 수 있습니다.
 more.help.heading,Help,도움말
 more.help.serviceWorker.description,This button can help fix issues in the app.,위 버튼을 누르면 앱의 문제를 해결하는 데 도움이 될 수 있습니다.
 more.help.serviceWorker.button,Reset,초기화
-more.privacy.heading,Privacy,개인정보 보호
-more.privacy.description,"I will never run ads or steal your personal data. I use <plausible>Plausible Analytics</plausible>, which is self-funded, independent, hosted in the EU, and doesn't store any cookies on your computer.","절대 광고를 게재하거나 개인정보를 도용하지 않습니다. 저는 <plausible>Plausible Analytics</plausible>를 사용하고 있으며, 이곳은 유럽 연합에서 자체적으로 자금을 조달하고 독립적이며 당신의 컴퓨터에 쿠키를 저장하지 않습니다."
-more.givingBack.heading,Showing appreciation,감사 표하기
-more.givingBack.description,"I have spent countless hours improving this site. If you appreciate what I've made, please consider donating to charities that support racial justice and transgender rights.",저는 이 사이트를 개선하는 데 많은 시간을 보냈습니다. 제가 만든 것에 고마움을 표하고 싶으시다면 흑인과 원주민 및 트랜스젠더 권리를 지원하는 자선 단체에 기부하는 것을 고려해 주세요.
-more.thanks.heading,Credits,도움을 주신 분들
-more.thanks.description,See everyone who's helped make this website in the <credits>credits</credits>.,이 웹사이트 제작에 도움을 주신 분들은 <credits>크레딧</credits>에서 확인할 수 있습니다.
 more.openSource.heading,Open source,오픈 소스
-more.openSource.description,Source code is available on <github>GitHub</github>.,소스 코드는 <github>GitHub</github>에서 확인할 수 있습니다.
+more.openSource.description,This calculator is adapted from the open source <github>PKMN.help</github> project by Sage Fennel.,
 more.legalInfo.heading,Legal info,법률 정보
-types.normal,Normal,노말
-types.fighting,Fighting,격투
-types.flying,Flying,비행
-types.poison,Poison,독
-types.ground,Ground,땅
-types.rock,Rock,바위
-types.bug,Bug,벌레
-types.ghost,Ghost,고스트
-types.steel,Steel,강철
-types.fire,Fire,불꽃
-types.water,Water,물
-types.grass,Grass,풀
-types.electric,Electric,전기
-types.psychic,Psychic,에스퍼
-types.ice,Ice,얼음
-types.dragon,Dragon,드래곤
-types.dark,Dark,악
-types.fairy,Fairy,페어리
-types.stellar,Stellar,스텔라
-types.none,None,없음
+types.air,Air,
+types.basic,Basic,
+types.bug,Bug,
+types.dark,Dark,
+types.earth,Earth,
+types.electric,Electric,
+types.fairy,Fairy,
+types.fire,Fire,
+types.flora,Flora,
+types.frost,Frost,
+types.martial,Martial,
+types.metal,Metal,
+types.mystic,Mystic,
+types.psychic,Psychic,
+types.soul,Soul,
+types.toxic,Toxic,
+types.water,Water,
+types.none,None,
 banners.updateReady.description,An update is available,새 버전이 있습니다!
 banners.updateReady.whatsNew,What's new,새로운 기능
 banners.updateReady.update,Update,업데이트

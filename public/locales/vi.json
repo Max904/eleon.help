@@ -1,9 +1,7 @@
 {
-  "title": "Máy Tính Toán Hệ Pokémon",
   "navigation": {
     "offense": "Tấn Công",
     "defense": "Phòng Thủ",
-    "pokedex": "Pokédex",
     "other": "Khác",
     "settings": "Cài Đặt",
     "about": "Thông Tin",
@@ -11,11 +9,6 @@
     "close": "Đóng"
   },
   "offense": {
-    "chooseTypes": "Chọn hệ tấn công",
-    "mode": {
-      "combination": "Song hệ",
-      "single": "Đơn hệ"
-    },
     "matchups": {
       "summary": {
         "heading": "Tóm tắt số liệu sát thương",
@@ -27,196 +20,18 @@
       "types": {
         "heading": "Sát thương đến các đơn/song hệ"
       }
-    },
-    "abilities": {
-      "choose": "Chọn đặc tính"
-    },
-    "specialMoves": {
-      "choose": "Chọn tuyệt kỹ đặc biệt",
-      "names": {
-        "freeze-dry": "Đông Khô (Freeze Dry)",
-        "thousand_arrows": "Ngàn Mũi Tên (Thousand Arrows)",
-        "flying_press": "Ép Bay (Flying Press)"
-      }
-    },
-    "coverage": {
-      "heading": "Danh sách khả năng bao phủ của tất cả Pokémon trong Pokédex",
-      "edit": "Sửa danh sách"
-    },
-    "teraPokemon": "Pokémon Tera hóa",
-    "coverageList": {
-      "empty": "Không có Pokémon nào hoặc không có hệ được chọn"
-    }
-  },
-  "coverage": {
-    "heading": "Danh sách khả năng bao phủ hệ của tất cả Pokémon trong Pokédex",
-    "paragraph1": "Nhập/xuất tệp CSV Pokédex tùy chỉnh để xem khả năng bao phủ hệ của các Pokémon khác nhau. Tạo tệp CSV tùy chỉnh chỉ với Pokémon cấp OU hoặc thậm chí tạo Pokémon của riêng bạn từ đầu.",
-    "paragraph2": "Dữ liệu CSV được tải theo tên tiêu đề cột chứ không phải theo thứ tự cột, vì vậy bạn có thể thêm hoặc sắp xếp lại các cột nếu muốn (ví dụ: thêm cột “cấp” hoặc cột “ghi chú”).",
-    "paragraph3": "Các tệp CSV có thể được chỉnh sửa bằng Google Trang tính, Microsoft Excel, OpenOffice, LibreOffice, Notepad, v.v.",
-    "csvHeaders": {
-      "number": "Số",
-      "name": "Tên",
-      "type1": "Hệ 1",
-      "type2": "Hệ 2",
-      "type3": "Hệ 3"
-    },
-    "export": {
-      "button": "Xuất tệp",
-      "description": "Xuất Pokédex mặc định sang tệp CSV"
-    },
-    "import": {
-      "button": "Nhập tệp",
-      "description": "Nhập tệp CSV Pokédex đã chỉnh sửa"
-    },
-    "reset": {
-      "button": "Khởi động lại",
-      "description": "Khởi động lại về Pokédex mặc định"
-    },
-    "filename": "PKMN.help bao phủ hệ.csv",
-    "status": {
-      "imported": "Nhập {{ n }} dạng Pokémon từ \"{{ tệp }}\"",
-      "exported": "Xuất tệp các hình dạng Pokémon mặc định",
-      "reset": "Load các hình dạng Pokémon mặc định",
-      "errored": "Lỗi tải CSV. Bạn đừng thay đổi tiêu đề."
     }
   },
   "defense": {
-    "chooseTypes": "Chọn hệ (tối đa hai, ba nếu điều chỉnh cài đặt)",
-    "chooseAbility": "Chọn Đặc Tính",
-    "chooseTeraType": "Chọn hệ tera",
-    "abilityNames": {
-      "none": "Không có",
-      "tinted_lens": "Ống Kính Màu (Tinted Lens)",
-      "scrappy": "Can Đảm (Scrappy)",
-      "tera_shell": "Lớp Vỏ Tera (Tera Shell)",
-      "filter": "Bộ Lọc (Filter)",
-      "wonder_guard": "Phòng Ngự Thần Kì (Wonder Guard)",
-      "delta_stream": "Luồng Gió Delta (Delta Stream)",
-      "fluffy": "Lông Xốp (Fluffy)",
-      "purifying_salt": "Muối Tinh Khiết (Purifying Salt)",
-      "heatproof": "Cách Nhiệt (Heatproof)",
-      "water_bubble": "Bong Bóng Nước (Water Bubble)",
-      "thick_fat": "Mỡ Dày (Thick Fat)",
-      "earth_eater": "Ăn Đất (Earth Eater)",
-      "levitate": "Lơ Lửng (Levitate)",
-      "flash_fire": "Tiếp Lửa (Flash Fire)",
-      "well_baked_body": "Cơ Thể Nướng Kỹ (Well-Baked Body)",
-      "dry_skin": "Da Khô (Dry Skin)",
-      "storm_drain": "Thoát Nước Mưa (Storm Drain)",
-      "water_absorb": "Trữ Nước (Water Absorb)",
-      "sap_sipper": "Ăn Cỏ (Sap Sipper)",
-      "lightning_rod": "Cột Thu Lôi (Lighting Rod)",
-      "motor_drive": "Đông Cơ Điện (Motor Drive)",
-      "volt_absorb": "Trữ Điện (Volt Absorb)",
-      "primordial_sea": "Biển Ban Sơ (Primordial Sea)",
-      "desolate_land": "Đất Tận Cùng (Desolate Land)",
-      "solid_rock": "Đá Cứng (Solid Rock)",
-      "prism_armor": "Giáp Lăng Kính (Prism Armor)"
-    },
-    "mode": {
-      "solo": "1 Pokémon (Solo)",
-      "team": "Nhiều Pokémon (Đội/Team)"
-    },
     "team": {
       "tableHeading": "Danh sách các matchup",
-      "heading": "Chỉnh sửa đội Pokémon",
-      "add": "Thêm Pokémon",
-      "displayType": "Chọn bảng định dạng",
-      "weak": "Yếu thế",
-      "resist": "Kháng cự",
-      "simple": "Đơn giản",
-      "complex": "Cầu kì",
       "type": "Hệ",
       "edit": "Chỉnh sửa",
       "remove": "Xóa"
     }
   },
-  "pokedex": {
-    "search": {
-      "description": "Tìm kiếm bằng tên, số, hoặc hệ",
-      "help": "Trợ giúp",
-      "helpLong": "Trợ giúp, tìm kiếm Pokédex",
-      "notFound": "Không tìm kiếm được Pokémon"
-    },
-    "cry": {
-      "text": "Tiếng kêu"
-    },
-    "shiny": {
-      "text": "Shiny"
-    },
-    "gender": {
-      "text": "Giới tính"
-    },
-    "pagination": {
-      "next": "Tiếp",
-      "nextLong": "Tiếp",
-      "previous": "Trước",
-      "previousLong": "Trước",
-      "firstLong": "Trang đầu",
-      "lastLong": "Trang cuối"
-    },
-    "sorting": {
-      "sortBy": "Sắp xếp theo",
-      "auto": "Tự động"
-    },
-    "stats": {
-      "hp": "Máu",
-      "hpLong": "HP/Máu",
-      "attack": "Tấn Công VL",
-      "attackLong": "Tấn Công Vật Lý",
-      "defense": "Phòng Thủ VL",
-      "defenseLong": "Phòng Thủ Vật Lý",
-      "specialAttack": "Tấn Công ĐB",
-      "specialAttackLong": "Tấn Công Đặc Biệt",
-      "specialDefense": "Phòng Thủ ĐB",
-      "specialDefenseLong": "Phòng Thủ Đặc Biệt",
-      "speed": "Tốc Độ",
-      "speedLong": "Tốc Độ",
-      "total": "Tổng Chỉ Số Năng Lực",
-      "totalLong": "Tổng Chỉ Số Năng Lực (Base Stat Total)"
-    }
-  },
-  "pokedexHelp": {
-    "searchByName": {
-      "heading": "Tìm kiếm bằng tên",
-      "description": "Bạn có thể tìm kiếm một Pokémon bằng tên. Nếu bạn chỉ có thể nhớ mang máng tên, hệ thống tìm kiếm có thể vẫn sẽ giúp bạn tìm được Pokemon bạn muốn, trừ khi bạn đánh sai tên."
-    },
-    "searchByNumber": {
-      "heading": "Tìm kiếm bằng số Pokédex",
-      "description": "Tìm kiếm bằng số Pokédex. Ví dụ: Nếu bạn muốn tìm Bulbasaur, đánh '1', thay vì '#001'."
-    },
-    "searchByType": {
-      "heading": "Tìm kiếm bằng hệ",
-      "description": "Đây là một vài ví dụ cách để tìm Pokémon bằng tên hệ."
-    },
-    "searchExamples": {
-      "type": {
-        "query": "giacdau",
-        "description": "Tìm kiếm các Pokémon hệ Giác Đấu trong tất cả forms (hình dạng) (ví dụ: Machamp, Lucario, Blaziken). LƯU Ý: Đánh \"giacdau\" liền kề không cách."
-      },
-      "doubleType": {
-        "query": "nuoc bay",
-        "description": "Tìm kiếm các Pokémon thuộc song hệ Nước/Bay (ví dụ: Gyarados) hay Bay/Nước (ví dụ: Cramorant)."
-      },
-      "singleType": {
-        "query": "co trong",
-        "description": "Tìm kiếm các Pokémon chỉ thuộc hệ Cỏ và không hệ thứ hai nào khác (ví dụ: Tangela, Chikorita, Lilligant)."
-      }
-    }
-  },
-  "about": {
-    "easterEgg": {
-      "button": "Xem 1 Pokémon ngẫu nhiên"
-    }
-  },
   "more": {
-    "contact": {
-      "heading": "Liên hệ với tôi",
-      "intro": "Xin chào, tôi là <homepage>Sage</homepage> vào tôi là người tạo ra trang web Máy Tính Toán Hệ trong Pokémon này (PKMN.help).",
-      "email": "Bạn có thể email bất kể câu hỏi và cảm ơn đến <email>pkmn@wavebeem.com</email>."
-    },
     "settings": {
-      "heading": "Cài Đặt",
       "language": {
         "label": "Ngôn Ngữ",
         "default": "Tự động nhận dạng ngôn ngữ",
@@ -232,27 +47,7 @@
           "dark": "Tối",
           "night": "Đêm"
         }
-      },
-      "typeCount": {
-        "label": "Số lượng hệ",
-        "help": "Pokémon có thể có đến 3 hệ (tạm thời) nếu như Pokémon bị dính bời Nguyền Rủa Rừng (Forest's Curse) hoặc Trick-or-Treat. Lựa chọn '3 hệ' bị giấu mặc định do sự hiếm hoi để xảy ra.",
-        "values": {
-          "2": "Hai hệ (2)",
-          "3": "Ba hệ (3)"
-        }
-      },
-      "battleVariant": {
-        "label": "Biến Thể Trận Đấu",
-        "help": "Trong một Trận Đấu Đối Ngược, bảng khắc chế thuộc tính bị đảo ngược hoàn toàn (hệ nào bình thường mạnh đến hệ nào giờ đây bị kháng cự và ngược lại). Không có hệ nào có vô hiệu hóa (immunities) hết.",
-        "values": {
-          "regular": "Bình Thường",
-          "inverse_battle": "Trận Đấu Đối Ngược (Inverse Battle)"
-        }
       }
-    },
-    "changes": {
-      "heading": "Có gì mới?",
-      "description": "Xem các tin tức trong <changelog>trang nhật ký update</changelog> (Tiếng Anh)."
     },
     "help": {
       "heading": "Hỗ Trợ",
@@ -261,47 +56,12 @@
         "button": "Khởi Động lại"
       }
     },
-    "privacy": {
-      "heading": "Riêng Tư",
-      "description": "Tôi sẽ không bao giờ chạy ad hay trộm thông tin riêng tư của bạn. Tôi dùng <plausible>Plausible Analytics</plausible>, một trang web độc lập tự tài trợ ở Liên Minh Châu Âu (EU) không dự trữ cookie vào máy tính của bạn."
-    },
-    "givingBack": {
-      "heading": "Bày tỏ đánh giá",
-      "description": "Tôi đã dành bao thời gian cải thiện trang web này. Nếu bạn đánh giá cao thành quả của tôi, nếu có thể, xin bạn quyên góp cho các từ thiện chống phân biệt người da màu và người chuyển giới."
-    },
-    "thanks": {
-      "heading": "Chân thành cảm ơn đến",
-      "description": "Xem <credits>trang ghi công</credits> để thấy tất cả những người đã giúp làm trang web này (Tiếng Anh)."
-    },
     "openSource": {
-      "heading": "Nguồn mở",
-      "description": "Bản code có sẵn trên <github>GitHub</github>."
+      "heading": "Nguồn mở"
     },
     "legalInfo": {
       "heading": "Thông tin pháp lý"
     }
-  },
-  "types": {
-    "normal": "Thường",
-    "fighting": "Giác Đấu",
-    "flying": "Bay",
-    "poison": "Độc",
-    "ground": "Đất",
-    "rock": "Đá",
-    "bug": "Bọ",
-    "ghost": "Ma",
-    "steel": "Thép",
-    "fire": "Lửa",
-    "water": "Nước",
-    "grass": "Cỏ",
-    "electric": "Điện",
-    "psychic": "Tâm Linh",
-    "ice": "Băng",
-    "dragon": "Rồng",
-    "dark": "Bóng Tối",
-    "fairy": "Tiên",
-    "stellar": "Stellar",
-    "none": "Trống"
   },
   "banners": {
     "updateReady": {

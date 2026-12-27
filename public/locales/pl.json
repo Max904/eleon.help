@@ -1,192 +1,18 @@
 {
-  "title": "Kalkulator typów Pokémonów",
   "navigation": {
     "offense": "Ofensywa",
-    "defense": "Defensywa",
-    "pokedex": "Pokédex"
-  },
-  "offense": {
-    "chooseTypes": "Wybierz typy",
-    "abilities": {
-      "choose": "Wybierz abilitki"
-    },
-    "specialMoves": {
-      "choose": "Wybierz specjalne ruchy",
-      "names": {
-        "freeze-dry": "Freeze-Dry",
-        "thousand_arrows": "Thousand Arrows",
-        "flying_press": "Flying Press"
-      }
-    },
-    "coverage": {
-      "heading": "Pokrycie Pokédexa",
-      "edit": "Edytuj listę"
-    },
-    "teraPokemon": "Tera Pokémon",
-    "coverageList": {
-      "empty": "Nie znaleziono Pokémona lub nie wybrano żadnego typu"
-    }
-  },
-  "coverage": {
-    "heading": "Pokrycie Pokédexa",
-    "paragraph1": "Importuj/eksportuj niestandardowe pliki Pokédex CSV, aby zobaczyć pokrycie dla różnych Pokémonów. Utwórz niestandardowy plik CSV tylko z Pokémonem poziomu OU, a nawet stwórz własnego Pokémona od podstaw.",
-    "paragraph2": "Dane CSV są ładowane według nazwy nagłówka kolumny, a nie kolejności kolumn, więc możesz dodawać kolumny lub zmieniać ich kolejność, jeśli chcesz (np. dodaj kolumnę „poziom” lub „uwagi”).",
-    "paragraph3": "Pliki CSV można edytować za pomocą Arkuszy Google, Microsoft Excel, OpenOffice, LibreOffice, Notatnika i innych.",
-    "csvHeaders": {
-      "number": "Numer",
-      "name": "Nazwa",
-      "type1": "1-szy Typ",
-      "type2": "2-gi Typ",
-      "type3": "3-ci Typ"
-    },
-    "export": {
-      "button": "Eksportuj",
-      "description": "Wyeksportuj domyślny Pokédex do pliku CSV"
-    },
-    "import": {
-      "button": "Importuj",
-      "description": "Zaimportuj edytowany plik Pokédex CSV"
-    },
-    "reset": {
-      "button": "Zresetuj",
-      "description": "Zresetuj do domyślnego Pokédexu"
-    },
-    "filename": "PKMN.help type coverage.csv",
-    "status": {
-      "imported": "Zaimportowano {{ n }} formularzy Pokémonów z „{{ file }}”",
-      "exported": "Wyeksportowano domyślne formy Pokémonów",
-      "reset": "Załadowano domyślne formy Pokémonów",
-      "errored": "Błąd ładowania pliku CSV. Nie zmieniaj nazw nagłówków."
-    }
+    "defense": "Defensywa"
   },
   "defense": {
-    "chooseTypes": "Wybierz typy",
-    "chooseAbility": "Wybierz abilitkę",
-    "chooseTeraType": "Wybierz typ terastalizacji",
-    "abilityNames": {
-      "none": "Brak",
-      "tinted_lens": "Tinted Lens",
-      "scrappy": "Scrappy",
-      "tera_shell": "Tera Shell",
-      "filter": "Filter",
-      "wonder_guard": "Wonder Guard",
-      "delta_stream": "Delta Stream",
-      "fluffy": "Fluffy",
-      "purifying_salt": "Purifying Salt",
-      "heatproof": "Heatproof",
-      "water_bubble": "Water Bubble",
-      "thick_fat": "Thick Fat",
-      "earth_eater": "Earth Eater",
-      "levitate": "Levitate",
-      "flash_fire": "Flash Fire",
-      "well_baked_body": "Well-Baked Body",
-      "dry_skin": "Dry Skin",
-      "storm_drain": "Storm Drain",
-      "water_absorb": "Water Absorb",
-      "sap_sipper": "Sap Sipper",
-      "lightning_rod": "Lightning Rod",
-      "motor_drive": "Motor Drive",
-      "volt_absorb": "Volt Absorb",
-      "primordial_sea": "Primordial Sea",
-      "desolate_land": "Desolate Land",
-      "solid_rock": "Solid Rock"
-    },
-    "mode": {
-      "solo": "Solo",
-      "team": "Drużyna"
-    },
     "team": {
       "tableHeading": "Liczba kombinacji",
-      "heading": "Edytuj drużynę Pokémon",
-      "add": "Dodaj Pokémona",
-      "displayType": "Format Tabeli",
-      "weak": "Słaby na",
-      "resist": "Odporny na",
-      "simple": "Prosty",
-      "complex": "Zaawansowany",
       "type": "Typ",
       "edit": "Edytuj",
       "remove": "Usuń"
     }
   },
-  "pokedex": {
-    "search": {
-      "description": "Szukaj według nazwy, numeru lub typu",
-      "help": "Pomoc",
-      "helpLong": "Pomoc, wyszukaj Pokédex",
-      "notFound": "Nie znaleziono Pokémona"
-    },
-    "cry": {
-      "text": "Głos"
-    },
-    "shiny": {
-      "text": "Shiny"
-    },
-    "pagination": {
-      "next": "Nast.",
-      "nextLong": "Następny",
-      "previous": "Poprz.",
-      "previousLong": "Poprzedni",
-      "firstLong": "Pierwszy",
-      "lastLong": "Ostatni"
-    },
-    "sorting": {
-      "sortBy": "Sortuj według",
-      "auto": "Auto"
-    },
-    "stats": {
-      "hp": "PŻ",
-      "hpLong": "Punkty Życia",
-      "attack": "Atak",
-      "attackLong": "Atak",
-      "defense": "Defensywa",
-      "defenseLong": "Defensywa",
-      "specialAttack": "Sp. Atk.",
-      "specialAttackLong": "Specjalny Atak",
-      "specialDefense": "Sp. Def.",
-      "specialDefenseLong": "Specjalna Defensywa",
-      "speed": "Szybk.",
-      "speedLong": "Szybkość",
-      "total": "Totalne",
-      "totalLong": "Totalne"
-    }
-  },
-  "pokedexHelp": {
-    "searchByName": {
-      "heading": "Szukaj według nazwy",
-      "description": "Możesz wyszukać Pokémona według nazwy. Jeśli pamiętasz tylko część imienia Pokémona, prawdopodobnie nadal może go dla ciebie znaleźć. Ale jeszcze nie radzi sobie z literówkami."
-    },
-    "searchByNumber": {
-      "heading": "Szukaj według numeru",
-      "description": "Szukaj według krajowego numeru dex. Jeśli chcesz Bulbasaura, po prostu wpisz 1, a nie #001."
-    },
-    "searchByType": {
-      "heading": "Szukaj według typu",
-      "description": "Oto kilka przykładów wyszukiwania według typu."
-    },
-    "searchExamples": {
-      "type": {
-        "query": "ognisty",
-        "description": "Szukaj Pokémonów, które mają ogień jako jeden ze swoich typów w dowolnej formie (np. Charmander, Charizard, Rotom)."
-      },
-      "doubleType": {
-        "query": "wodny latający",
-        "description": "Szukaj Pokémonów wodny/latający (np. Gyarados) lub latający/wodny(np. Cramorant)."
-      },
-      "singleType": {
-        "query": "trawiasty brak",
-        "description": "Szukaj Pokémonów, które są tylko typu trawiastego, bez drugiego typu (np. Tangela, Chikorita, Lilligant)."
-      }
-    }
-  },
   "more": {
-    "contact": {
-      "heading": "Skontaktuj się ze mną",
-      "intro": "Cześć, jestem <homepage>Sage</homepage> (oni) i stworzyłem ten kalkulator typów Pokémonów (PKMN.help).",
-      "email": "Wyślij swoje myśli i podziękowania e-mailem na adres <email>pkmn@wavebeem.com</email>."
-    },
     "settings": {
-      "heading": "Ustawienia",
       "language": {
         "label": "Język",
         "default": "Automatyczne wykrywanie języka",
@@ -202,19 +28,7 @@
           "dark": "Tryb Ciemny",
           "night": "Tryb Nocny"
         }
-      },
-      "typeCount": {
-        "label": "Ilość typów",
-        "help": "Pokémony mogą przez krótki czas mieć trzy typy jednocześnie, jeśli zostaną trafieni ruchami Forests’s Curse albo Trick-or-Treat. Pole trzeciego typu jest domyślnie ukryte, ponieważ jest rzadko używane.",
-        "values": {
-          "2": "Dwa typy (2)",
-          "3": "Trzy typy (3)"
-        }
       }
-    },
-    "changes": {
-      "heading": "Co nowego",
-      "description": "Zobacz, co nowego w <changelog>dzienniku zmian</changelog>."
     },
     "help": {
       "heading": "Pomoc",
@@ -223,47 +37,12 @@
         "button": "Zresetuj"
       }
     },
-    "privacy": {
-      "heading": "Prywatność",
-      "description": "Nigdy nie będę wyświetlać reklam ani kraść Twoich danych osobowych. Używam <plausible>Plausible Analytics</plausible>, która jest samofinansująca się, niezależna, hostowana w UE i nie przechowuje żadnych plików cookie na Twoim komputerze."
-    },
-    "givingBack": {
-      "heading": "Okazywanie uznania",
-      "description": "Spędziłem niezliczone godziny ulepszając tę stronę. Jeśli doceniasz to, co zrobiłem, rozważ przekazanie darowizny na rzecz organizacji charytatywnych, które wspierają prawa BIPOC i osób transpłciowych."
-    },
-    "thanks": {
-      "heading": "Szczególne podziękowania",
-      "description": "Zobacz wszystkich, którzy pomogli stwożyć tą stronę w <credits>szczególnych podziękowaniach</credits>"
-    },
     "openSource": {
-      "heading": "Otwarte źródło",
-      "description": "Otwarte źródło jest dostępne na <github>GitHubie</github>."
+      "heading": "Otwarte źródło"
     },
     "legalInfo": {
       "heading": "Informacje prawne"
     }
-  },
-  "types": {
-    "normal": "Normalny",
-    "fighting": "Walczący",
-    "flying": "Latający",
-    "poison": "Trujący",
-    "ground": "Ziemny",
-    "rock": "Kamienny",
-    "bug": "Robaczy",
-    "ghost": "Duch",
-    "steel": "Stalowy",
-    "fire": "Ognisty",
-    "water": "Wodny",
-    "grass": "Trawiasty",
-    "electric": "Elektryczny",
-    "psychic": "Psychiczny",
-    "ice": "Lodowy",
-    "dragon": "Smoczy",
-    "dark": "Mroczny",
-    "fairy": "Bajkowy",
-    "stellar": "Stellar",
-    "none": "Brak"
   },
   "banners": {
     "updateReady": {

@@ -22,7 +22,7 @@ async function generateLicenses(): Promise<void> {
     })
     .join("\n");
   const body = html`<h1>Open Source Licenses</h1>
-    <p>PKMN.help is built with the following open source packages.</p>
+    <p>Eleon.help is built with the following open source packages.</p>
     <p>Thank you to everyone who makes and maintains them.</p>
     ${sections}`;
   await writeTextFile(
@@ -51,11 +51,7 @@ async function generateCredits(): Promise<void> {
 
 async function generate404(): Promise<void> {
   const body = html`<h1>404 Not found</h1>
-    <p>
-      If you see this page, email Sage (<a href="mailto:pkmn@wavebeem.com"
-        ><strong>pkmn<wbr />@wavebeem.com</strong></a
-      >) about it.
-    </p>`;
+    <p>This page could not be found. Head back to the calculator!</p>`;
   await writeTextFile(
     "public/404/index.html",
     page({ title: "404 Not found", body }),
@@ -81,7 +77,7 @@ function page({ title, body }: { title: string; body: string }): string {
       <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>${title} &ndash; PKMN.help</title>
+        <title>${title} &ndash; Eleon.help</title>
         <link rel="stylesheet" href="/static.css" />
       </head>
       <body>

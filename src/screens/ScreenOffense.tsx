@@ -4,36 +4,18 @@ import { ReactNode, useCallback, useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { useLocation, useNavigate } from "react-router-dom";
 import { useSessionStorage } from "usehooks-ts";
-import { Card } from "../components/Card";
-import {
-  CheckboxGroup,
-  CheckboxGroupOption,
-} from "../components/CheckboxGroup";
 import { ClearChoices } from "../components/ClearChoices";
 import { CopyButton } from "../components/CopyButton";
-import { DexCoverage } from "../components/DexCoverage";
-import { FancyLink } from "../components/FancyLink";
 import { FancyText } from "../components/FancyText";
 import { Flex } from "../components/Flex";
 import { Matchups } from "../components/Matchups";
 import { MultiTypeSelector } from "../components/MultiTypeSelector";
 import { PageTitle } from "../components/PageTitle";
-import { PlainBadge } from "../components/PlainBadge";
-import { IconEdit, IconSettings } from "../components/icons";
-import { useAppContext } from "../hooks/useAppContext";
-import { useBattleVariant } from "../hooks/useBattleVariant";
-import { useGeneration } from "../hooks/useGeneration";
 import { useSearch } from "../hooks/useSearch";
-import { useVersionGroup } from "../hooks/useVersionGroup";
-import { useVersionGroupName } from "../hooks/useVersionGroupName";
-import { compare } from "../misc/compare";
 import {
-  AbilityName,
-  SpecialMove,
+  MAX_TYPES,
   Type,
-  hasAbilities,
-  removeInvalidOffenseTypesForGeneration,
-  splitTokens,
+  normalizeTypes,
   typesFromString,
 } from "../misc/data-types";
 import styles from "./ScreenOffense.module.css";
@@ -43,14 +25,9 @@ export type ScreenOffenseProps = {
 };
 
 export function ScreenOffense({ mode }: ScreenOffenseProps): ReactNode {
-  const typeLimit = Infinity;
-  // const typeLimit = mode === "single" ? 1 : Infinity;
+  const typeLimit = MAX_TYPES;
 
-  const [battleVariant] = useBattleVariant();
-
-  const { coverageTypes, fallbackCoverageTypes, isLoading } = useAppContext();
-  const generation = useGeneration();
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const search = useSearch();
   const navigate = useNavigate();
   const location = useLocation();
@@ -58,11 +35,9 @@ export function ScreenOffense({ mode }: ScreenOffenseProps): ReactNode {
     "offense.types",
     [],
   );
-  const [versionGroup] = useVersionGroup();
-  const versionGroupName = useVersionGroupName();
 
   useEffect(() => {
-    setOffenseTypes((types) => types.slice(-typeLimit));
+    setOffenseTypes((types) => normalizeTypes(types).slice(-typeLimit));
   }, [typeLimit, setOffenseTypes]);
 
   useEffect(() => {
@@ -70,85 +45,21 @@ export function ScreenOffense({ mode }: ScreenOffenseProps): ReactNode {
       return;
     }
     if (search.has("types")) {
-      setOffenseTypes(typesFromString(search.get("types") || ""));
-    }
-    if (search.has("moves")) {
-      setSpecialMoves(splitTokens(search.get("moves") || "") as any);
-    }
-    if (search.has("abilities")) {
-      setAbilities(splitTokens(search.get("abilities") || "") as any);
+      setOffenseTypes(
+        typesFromString(search.get("types") || "").slice(-typeLimit),
+      );
     }
     navigate({ ...location, search: "" }, { replace: true });
   }, [search, location]);
 
-  useEffect(() => {
-    setOffenseTypes((offenseTypes) =>
-      removeInvalidOffenseTypesForGeneration(generation, offenseTypes),
-    );
-  }, [generation]);
-
-  const listLength = coverageTypes?.length ?? 0;
-  const listLengthFormatted = listLength.toLocaleString(i18n.languages);
-
-  const specialMovesOptions: CheckboxGroupOption<SpecialMove>[] = [
-    {
-      id: "thousand_arrows",
-      name: t(`offense.specialMoves.names.thousand_arrows`),
-    },
-    {
-      id: "freeze-dry",
-      name: t(`offense.specialMoves.names.freeze-dry`),
-    },
-    {
-      id: "flying_press",
-      name: t(`offense.specialMoves.names.flying_press`),
-    },
-  ] as const;
-  specialMovesOptions.sort((a, b) => {
-    return compare(a.name, b.name);
-  });
-
-  const [specialMoves, setSpecialMoves] = useSessionStorage<SpecialMove[]>(
-    "offense.specialMoves",
-    [],
-  );
-
-  const abilitiesOptions: CheckboxGroupOption<AbilityName>[] = [
-    {
-      id: "tinted_lens",
-      name: t(`defense.abilityNames.tinted_lens`),
-    },
-    { id: "scrappy", name: t(`defense.abilityNames.scrappy`) },
-  ] as const;
-  abilitiesOptions.sort((a, b) => {
-    return compare(a.name, b.name);
-  });
-
-  const [abilities, setAbilities] = useSessionStorage<AbilityName[]>(
-    "offense.abilities",
-    [],
-  );
-
   const resetOffense = useCallback((): void => {
     setOffenseTypes([]);
-    setAbilities([]);
-    setSpecialMoves([]);
     navigate({ ...location, search: "" }, { replace: true });
-  }, [setOffenseTypes, setAbilities, setSpecialMoves, navigate, location]);
-
-  useEffect(() => {
-    setAbilities([]);
-  }, [versionGroup]);
+  }, [setOffenseTypes, navigate, location]);
 
   const permalink = new URL(window.location.href);
   if (offenseTypes.length > 0) {
     permalink.searchParams.set("types", offenseTypes.join(" "));
-  }
-  if (abilities.length > 0) {
-    permalink.searchParams.set("abilities", abilities.join(" "));
-  }
-  if (specialMoves.length > 0) {
-    permalink.searchParams.set("moves", specialMoves.join(" "));
   }
 
   return (
@@ -167,34 +78,11 @@ export function ScreenOffense({ mode }: ScreenOffenseProps): ReactNode {
             <Str id="offense.chooseTypes" />
           </FancyText>
           <MultiTypeSelector
-            versionGroup={versionGroup}
             value={offenseTypes}
             onChange={setOffenseTypes}
             limit={typeLimit}
           />
         </Flex>
-        <Flex direction="column" gap="small">
-          <FancyText tag="h2" fontSize="large" fontWeight="medium">
-            <Str id="offense.specialMoves.choose" />
-          </FancyText>
-          <CheckboxGroup
-            options={specialMovesOptions}
-            value={specialMoves}
-            onChange={setSpecialMoves}
-          />
-        </Flex>
-        {hasAbilities(versionGroup) && (
-          <Flex direction="column" gap="small">
-            <FancyText tag="h2" fontSize="large" fontWeight="medium">
-              <Str id="offense.abilities.choose" />
-            </FancyText>
-            <CheckboxGroup
-              options={abilitiesOptions}
-              value={abilities}
-              onChange={setAbilities}
-            />
-          </Flex>
-        )}
 
         <Flex direction="column" gap="small">
           <Flex gap="medium" wrap>
@@ -206,66 +94,12 @@ export function ScreenOffense({ mode }: ScreenOffenseProps): ReactNode {
         </Flex>
       </Flex>
       <Flex direction="column" gap="large">
-        <Flex hidden={battleVariant !== "inverse_battle"}>
-          <PlainBadge>
-            <Str id="more.settings.battleVariant.values.inverse_battle" />
-          </PlainBadge>
-        </Flex>
         <Matchups
-          battleVariant={battleVariant}
           kind={
             mode === "combination" ? "offense-combination" : "offense-single"
           }
-          versionGroup={versionGroup}
           types={offenseTypes}
-          ability="none"
-          teraType={Type.none}
-          specialMoves={specialMoves}
-          offenseAbilities={abilities}
         />
-
-        <Flex flex="auto" />
-
-        <Flex direction="column" gap="small">
-          <FancyText tag="h2" fontSize="large" fontWeight="medium">
-            <Str id="offense.coverage.heading" />
-          </FancyText>
-          <Flex direction="row" align="center" gap="medium">
-            <FancyLink to="/settings/">
-              <Flex gap="small" align="center">
-                <IconSettings size={16} />
-                <FancyText tag="span" fontSize="medium" fontWeight="medium">
-                  {versionGroupName}
-                </FancyText>
-              </Flex>
-            </FancyLink>
-          </Flex>
-          <Card size="small">
-            <Flex direction="column" gap="large">
-              <DexCoverage
-                battleVariant={battleVariant}
-                versionGroup={versionGroup}
-                coverageTypes={coverageTypes ?? fallbackCoverageTypes}
-                types={offenseTypes}
-                isLoading={isLoading}
-                offenseAbilities={abilities}
-                specialMoves={specialMoves}
-              />
-            </Flex>
-          </Card>
-          <Flex direction="row" align="center" gap="medium" justify="flex-end">
-            <FancyLink to="/offense/coverage/">
-              <Flex gap="small" align="center">
-                <IconEdit size={16} />
-                <FancyText tag="span" fontSize="small">
-                  <Str id="offense.coverage.edit" />{" "}
-                  <span>({listLengthFormatted})</span>
-                </FancyText>
-              </Flex>
-            </FancyLink>
-            <FancyText tag="div" fontWeight="medium"></FancyText>
-          </Flex>
-        </Flex>
       </Flex>
     </main>
   );

@@ -1,9 +1,7 @@
 {
-  "title": "Calculateur de types Pokémon",
   "navigation": {
     "offense": "Offense",
     "defense": "Défense",
-    "pokedex": "Pokédex",
     "other": "Autres",
     "settings": "Paramètres",
     "about": "A propos",
@@ -11,11 +9,6 @@
     "close": "Fermer"
   },
   "offense": {
-    "chooseTypes": "Choisissez le type pour chaque attaque",
-    "mode": {
-      "combination": "Attaque combinée",
-      "single": "Attaque solo"
-    },
     "matchups": {
       "summary": {
         "heading": "Sommaire des match-ups",
@@ -27,197 +20,18 @@
       "types": {
         "heading": "Types de match-ups"
       }
-    },
-    "abilities": {
-      "choose": "Choisissez le talent"
-    },
-    "specialMoves": {
-      "choose": "Choisissez les attaques spéciales",
-      "names": {
-        "freeze-dry": "Lyophilisation",
-        "thousand_arrows": "Myria-Flèches",
-        "flying_press": "Flying Press"
-      }
-    },
-    "coverage": {
-      "heading": "Couverture du Pokédex",
-      "edit": "Modifier la liste"
-    },
-    "teraPokemon": "Pokémon Téracristallisé",
-    "coverageList": {
-      "empty": "Aucun Pokémon trouvé ou aucun type sélectionné"
-    }
-  },
-  "coverage": {
-    "heading": "Couverture du Pokédex",
-    "paragraph1": "Importez/exportez des fichiers CSV Pokédex personnalisés pour voir la couverture des faiblesses pour différents Pokémons. Créez un fichier CSV personnalisé avec juste le tier Pokémon OU (overused), ou créez votre Pokémon depuis zéro.",
-    "paragraph2": "Les données CSV sont chargées par nom d'en-tête de colonne, et non par ordre de colonne. Vous pouvez donc ajouter ou réorganiser des colonnes si vous le souhaitez (par exemple, ajouter une colonne \"tier\" ou une colonne \"notes\").",
-    "paragraph3": "Les dossiers CSV peuvent être modifiés avec Google Sheets, LibreOffice et d'autres.",
-    "csvHeaders": {
-      "number": "Numéro",
-      "name": "Nom",
-      "type1": "Type 1",
-      "type2": "Type 2",
-      "type3": "Type 3"
-    },
-    "export": {
-      "button": "Exporter",
-      "description": "Exporter le Pokédex par défaut vers un dossier CSV."
-    },
-    "import": {
-      "button": "Importer",
-      "description": "Importer un dossier Pokédex CSV édité"
-    },
-    "reset": {
-      "button": "Réinitialiser",
-      "description": "Réinitialiser vers le Pokédex par défaut"
-    },
-    "filename": "PKMN.help couverture de type.csv",
-    "status": {
-      "imported": "Importer {{ n }} forme Pokémon depuis “{{ file }}”",
-      "exported": "Pokémon exporté par défaut",
-      "reset": "Pokémon chargé par défaut",
-      "errored": "Erreur de chargement CSV. Ne pas changer le nom des entêtes."
     }
   },
   "defense": {
-    "chooseTypes": "Choisissez les types du Pokémon défenseur",
-    "chooseAbility": "Choisir le talent",
-    "chooseTeraType": "Choisir le type téracristal",
-    "abilityNames": {
-      "none": "Aucun",
-      "tinted_lens": "Lentitinté",
-      "scrappy": "Querelleur",
-      "tera_shell": "Téra-Carapace",
-      "filter": "Filtre",
-      "wonder_guard": "Garde Mystik",
-      "delta_stream": "Souffle Delta",
-      "fluffy": "Boule de Poils",
-      "purifying_salt": "Sel Purificateur",
-      "heatproof": "Ignifugé",
-      "water_bubble": "Aquabulle",
-      "thick_fat": "Isograisse",
-      "earth_eater": "Absorbe-Terre",
-      "levitate": "Lévitation",
-      "flash_fire": "Torche",
-      "well_baked_body": "Bien Cuit",
-      "dry_skin": "Peau Sèche",
-      "storm_drain": "Lavabo",
-      "water_absorb": "Absorbe-Eau",
-      "sap_sipper": "Herbivore",
-      "lightning_rod": "Paratonerre",
-      "motor_drive": "Motorisé",
-      "volt_absorb": "Absorbe-Volt",
-      "primordial_sea": "Mer Primaire",
-      "desolate_land": "Terre Finale",
-      "solid_rock": "Solide Roc",
-      "prism_armor": "Prisme-Armure"
-    },
-    "mode": {
-      "solo": "Pokémon seul",
-      "team": "Équipe"
-    },
     "team": {
       "tableHeading": "Nombre de match-ups",
-      "heading": "Modifier l'équipe Pokémon",
-      "add": "Ajouter un Pokémon",
-      "displayType": "Format du tableau",
-      "weak": "Faible",
-      "resist": "Résistant",
-      "simple": "Simple",
-      "complex": "Complexe",
       "type": "Type",
       "edit": "Modifier",
       "remove": "Supprimer"
     }
   },
-  "pokedex": {
-    "search": {
-      "description": "Recherche par nom, nombre ou types",
-      "help": "Aide",
-      "helpLong": "Aide, rechercher dans le Pokédex",
-      "notFound": "Aucun Pokémon trouvé"
-    },
-    "cry": {
-      "text": "Cri"
-    },
-    "shiny": {
-      "text": "Chromatique"
-    },
-    "gender": {
-      "text": "Genre"
-    },
-    "pagination": {
-      "next": "Suiv.",
-      "nextLong": "Suivant",
-      "previous": "Préc.",
-      "previousLong": "Précédent",
-      "firstLong": "Premier",
-      "lastLong": "Dernier"
-    },
-    "sorting": {
-      "sortBy": "Trier par",
-      "auto": "Auto"
-    },
-    "stats": {
-      "hp": "PV",
-      "hpLong": "Points de Vie",
-      "attack": "Atk.",
-      "attackLong": "Attaque",
-      "defense": "Déf.",
-      "defenseLong": "Défense",
-      "specialAttack": "Atk. Spé.",
-      "specialAttackLong": "Attaque Spéciale",
-      "specialDefense": "Déf. Spé.",
-      "specialDefenseLong": "Défense Spéciale",
-      "speed": "Vit.",
-      "speedLong": "Vitesse",
-      "total": "Total",
-      "totalLong": "Total"
-    }
-  },
-  "pokedexHelp": {
-    "title": "Pokédex - Aide",
-    "searchByName": {
-      "heading": "Rechercher par nom",
-      "description": "Vous pouvez rechercher un Pokémon par nom. Si vous ne vous rappelez que d'une partie du nom du Pokémon, cela fera probablement l'affaire. Si vous vous souvenez du nom du Pokémon en anglais, le site le trouvera. Le site ne peut pas gérer les fautes de frappes pour l'instant."
-    },
-    "searchByNumber": {
-      "heading": "Rechercher par nombre",
-      "description": "Recherche par numéro de Pokédex national. Si vous souhaitez rechercher Bulbizarre, tapez 1 et non #001."
-    },
-    "searchByType": {
-      "heading": "Recherche par type",
-      "description": "Voici quelques exemples de recherches par types."
-    },
-    "searchExamples": {
-      "type": {
-        "query": "Feu",
-        "description": "Rechercher des Pokémon qui ont le type Feu dans n'importe la quelle de leur forme (ex Salamèche, Dracaufeu, Motisma)."
-      },
-      "doubleType": {
-        "query": "eau vol",
-        "description": "Rechercher des Pokémon qui sont de types Eau/Vol (ex Léviator) ou de type Vol/Eau (Nigosier)."
-      },
-      "singleType": {
-        "query": "plante aucun",
-        "description": "Rechercher les Pokémon qui ont seulement le type Plante, sans second type (ex. Saquedeneu, Germinon, Fragilady)."
-      }
-    }
-  },
-  "about": {
-    "easterEgg": {
-      "button": "Montrer un Pokémon aléatoire"
-    }
-  },
   "more": {
-    "contact": {
-      "heading": "Me contacter",
-      "intro": "Bonjour, je suis <homepage>Sage</homepage> (iel), le·a créateur·ice de PKMN.help (Calulateur de Type Pokémon)",
-      "email": "Vous pouvez envoyer vos remerciements et vos suggestions à <email>pkmn@wavebeem.com</email>. Je suis seul⸱e a faire ce site pendant mon temps libre, donc soyez gentil. Je lis chaque mails et vos retours sont très précieux."
-    },
     "settings": {
-      "heading": "Paramètres",
       "language": {
         "label": "Langage",
         "default": "Détecter automatiquement la langue",
@@ -233,34 +47,7 @@
           "dark": "Sombre",
           "night": "Nuit"
         }
-      },
-      "versionGroup": {
-        "label": "Pokédex",
-        "help": "Contrôle les Pokémon et les types disponibles.",
-        "values": {
-          "all": "Pokédex National"
-        }
-      },
-      "typeCount": {
-        "label": "Nombre de types",
-        "help": "Un Pokémon peut avoir brièvement 3 types à la fois s'il est touché par la capacité Maléfice Sylvain ou Halloween. Le champ de sélection du troisième type est caché par défaut car il est rarement utilisé.",
-        "values": {
-          "2": "Deux types (2)",
-          "3": "Trois types (3)"
-        }
-      },
-      "battleVariant": {
-        "label": "Variation de combat",
-        "help": "Durant un Combat Inversé, les affinités de types sont inversés et aucun type n'est immunisé contre un autre type.",
-        "values": {
-          "regular": "Combat régulier",
-          "inverse_battle": "Combat Inversé"
-        }
       }
-    },
-    "changes": {
-      "heading": "Quoi de neuf",
-      "description": "Voici ce qui a changé dans les <changelog>notes de mise à jour</changelog>"
     },
     "help": {
       "heading": "Aide",
@@ -269,47 +56,12 @@
         "button": "Réinitialiser"
       }
     },
-    "privacy": {
-      "heading": "Confidentialité",
-      "description": "Je ne diffuserais jamais de publicités ni ne volerais vos données personnelles. J'utilise <plausible>Plausible Analytics</plausible>, qui est autofinancé, indépendant, hébergé dans l'Union Européenne et ne stocke aucun cookie sur votre ordinateur."
-    },
-    "givingBack": {
-      "heading": "Me remercier",
-      "description": "J'ai passé d'innombrables heures à améliorer ce site. Si vous appréciez ce que j'ai fait, veuillez, s'il vous plaît, envisager de faire un don à des organismes de bienfaisance qui soutiennent la justice raciale et les droits des transgenres."
-    },
-    "thanks": {
-      "heading": "Remerciements spéciaux",
-      "description": "Ici sont <credits>crédités</credits> toutes les personnes qui m'ont aidé⸱e à faire ce site web."
-    },
     "openSource": {
-      "heading": "Open source",
-      "description": "Le code source est disponible sur <github>GitHub</github>."
+      "heading": "Open source"
     },
     "legalInfo": {
       "heading": "Informations légales"
     }
-  },
-  "types": {
-    "normal": "Normal",
-    "fighting": "Combat",
-    "flying": "Vol",
-    "poison": "Poison",
-    "ground": "Sol",
-    "rock": "Roche",
-    "bug": "Insecte",
-    "ghost": "Spectre",
-    "steel": "Acier",
-    "fire": "Feu",
-    "water": "Eau",
-    "grass": "Plante",
-    "electric": "Électrik",
-    "psychic": "Psy",
-    "ice": "Glace",
-    "dragon": "Dragon",
-    "dark": "Ténèbres",
-    "fairy": "Fée",
-    "stellar": "Stellaire",
-    "none": "Aucun"
   },
   "banners": {
     "updateReady": {

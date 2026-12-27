@@ -9,7 +9,7 @@ interface PageTitleProps {
 }
 
 export function PageTitle({ title }: PageTitleProps): ReactNode {
-  usePageTitle(`${title} ${characters.ndash} PKMN.help`);
+  usePageTitle(`${title} ${characters.ndash} Eleon.help`);
   return (
     <FancyText
       tag="h1"

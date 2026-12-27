@@ -1,9 +1,7 @@
 {
-  "title": "Calculadora de Tipos de Pokémon",
   "navigation": {
     "offense": "Ataque",
     "defense": "Defesa",
-    "pokedex": "Pokédex",
     "other": "Outros",
     "settings": "Definições",
     "about": "Sobre",
@@ -11,11 +9,6 @@
     "close": "Fechar"
   },
   "offense": {
-    "chooseTypes": "Escolher tipos de ataque",
-    "mode": {
-      "combination": "Duo",
-      "single": "Singular"
-    },
     "matchups": {
       "summary": {
         "heading": "Resumo da partida",
@@ -27,196 +20,18 @@
       "types": {
         "heading": "Tipos de confronto"
       }
-    },
-    "abilities": {
-      "choose": "Escolher habilidades"
-    },
-    "specialMoves": {
-      "choose": "Escolher movimentos especiais",
-      "names": {
-        "freeze-dry": "Congelar a Seco",
-        "thousand_arrows": "Mil Flechas",
-        "flying_press": "Prensa Voadora"
-      }
-    },
-    "coverage": {
-      "heading": "Cobertura da Pokédex",
-      "edit": "Editar lista"
-    },
-    "teraPokemon": "Pokémon Tera",
-    "coverageList": {
-      "empty": "Nenhum Pokémon encontrado ou nenhum tipo selecionado"
-    }
-  },
-  "coverage": {
-    "heading": "Cobertura da Pokédex",
-    "paragraph1": "Importar/exportar ficheiros CSV da Pokédex personalizados para ver a cobertura de diferentes Pokémons. Crie um ficheiro CSV personalizado apenas com os Pokémons da categoria OU ou crie os seus próprios Pokémons de raiz.",
-    "paragraph2": "Os dados CSV são carregados por nome de coluna e não por ordem de coluna, pelo que pode adicionar ou reordenar colunas se quiser (por exemplo, adicionar uma coluna \"nível\" ou uma coluna \"notas\").",
-    "paragraph3": "Os ficheiros CSV podem ser editados com o Google Sheets, o Microsoft Excel, o OpenOffice, o LibreOffice, o Notepad e muito mais.",
-    "csvHeaders": {
-      "number": "Número",
-      "name": "Nome",
-      "type1": "Tipo 1",
-      "type2": "Tipo 2",
-      "type3": "Tipo 3"
-    },
-    "export": {
-      "button": "Exportar",
-      "description": "Exportar a Pokédex predefinida para um ficheiro CSV"
-    },
-    "import": {
-      "button": "Importar",
-      "description": "Importar um ficheiro CSV da Pokédex editada"
-    },
-    "reset": {
-      "button": "Reiniciar",
-      "description": "Repor para a Pokédex predefinida"
-    },
-    "filename": "PKMN.help cobertura por tipo.csv",
-    "status": {
-      "imported": "Importadas {{ n }} formas de Pokémon de “{{ file }}\"",
-      "exported": "Formas de Pokémon predefinidas exportadas",
-      "reset": "Formas de Pokémon predefinidas carregadas",
-      "errored": "Erro ao carregar CSV. Não alterar os nomes dos cabeçalhos."
     }
   },
   "defense": {
-    "chooseTypes": "Escolher tipos",
-    "chooseAbility": "Escolher habilidade",
-    "chooseTeraType": "Selecionar o tipo de tera",
-    "abilityNames": {
-      "none": "Nenhum",
-      "tinted_lens": "Lentes Tingidas",
-      "scrappy": "Scrappy",
-      "tera_shell": "Concha Tera",
-      "filter": "Filtro",
-      "wonder_guard": "Guarda Maravilhosa",
-      "delta_stream": "Corrente Delta",
-      "fluffy": "Fofinho",
-      "purifying_salt": "Sal Purificador",
-      "heatproof": "À Prova de Fogo",
-      "water_bubble": "Bolha de Água",
-      "thick_fat": "Gordura Espessa",
-      "earth_eater": "Devorador de Terra",
-      "levitate": "Levitação",
-      "flash_fire": "Corpo Ardente",
-      "well_baked_body": "Corpo Bem Assado",
-      "dry_skin": "Pele Seca",
-      "storm_drain": "Atração de Tormentas",
-      "water_absorb": "Absorção de Água",
-      "sap_sipper": "Bebedor de Seiva",
-      "lightning_rod": "Para-Raios",
-      "motor_drive": "Motor Elétrico",
-      "volt_absorb": "Absorção de Eletricidade",
-      "primordial_sea": "Mar primordial",
-      "desolate_land": "Terra Desolada",
-      "solid_rock": "Pedra Sólida",
-      "prism_armor": "Armadura prismática"
-    },
-    "mode": {
-      "solo": "Solo",
-      "team": "Equipa"
-    },
     "team": {
       "tableHeading": "Contagem dos confrontos",
-      "heading": "Editar equipa de Pokémons",
-      "add": "Adicionar Pokémon",
-      "displayType": "Formato da tabela",
-      "weak": "Fraco",
-      "resist": "Resistente",
-      "simple": "Simples",
-      "complex": "Complexo",
       "type": "Tipo",
       "edit": "Editar",
       "remove": "Remover"
     }
   },
-  "pokedex": {
-    "search": {
-      "description": "Pesquisar por nome, número ou tipos",
-      "help": "Ajuda",
-      "helpLong": "Ajuda, procurar na Pokédex",
-      "notFound": "Nenhum Pokémon encontrado"
-    },
-    "cry": {
-      "text": "Chorar"
-    },
-    "shiny": {
-      "text": "Brilhante"
-    },
-    "gender": {
-      "text": "Género"
-    },
-    "pagination": {
-      "next": "Seguinte",
-      "nextLong": "Seguinte",
-      "previous": "Anterior",
-      "previousLong": "Anterior",
-      "firstLong": "Primeiro",
-      "lastLong": "Último"
-    },
-    "sorting": {
-      "sortBy": "Ordenar por",
-      "auto": "Automatico"
-    },
-    "stats": {
-      "hp": "Vida",
-      "hpLong": "Pontos de Vida",
-      "attack": "Ataque",
-      "attackLong": "Ataque",
-      "defense": "Defesa",
-      "defenseLong": "Defesa",
-      "specialAttack": "Atk. Esp.",
-      "specialAttackLong": "Ataque Especial",
-      "specialDefense": "Def. Esp.",
-      "specialDefenseLong": "Defesa Especial",
-      "speed": "Velocidade",
-      "speedLong": "Velocidade",
-      "total": "Total",
-      "totalLong": "Total"
-    }
-  },
-  "pokedexHelp": {
-    "searchByName": {
-      "heading": "Pesquisar por nome",
-      "description": "Pode procurar um Pokémon pelo nome. Se só se lembrar de parte do nome do Pokémon, é provável que o consiga encontrar na mesma. No entanto, a pesquisa não consegue lidar com erros de escrita por enquanto."
-    },
-    "searchByNumber": {
-      "heading": "Pesquisar por número",
-      "description": "Pesquisar por número da dex nacional. Se quiseres Bulbasaur, basta digitar 1 e não #001."
-    },
-    "searchByType": {
-      "heading": "Pesquisar por tipo",
-      "description": "Eis alguns exemplos de como pesquisar por tipo."
-    },
-    "searchExamples": {
-      "type": {
-        "query": "fogo",
-        "description": "Pesquisar por Pokémons que tenham fogo como um dos seus tipos em qualquer forma (por exemplo, Charmander, Charizard, Rotom)."
-      },
-      "doubleType": {
-        "query": "água voador",
-        "description": "Pesquisar por Pokémons que sejam água/voador (por exemplo, Gyarados) ou voador/água (por exemplo, Cramorant)."
-      },
-      "singleType": {
-        "query": "relva nenhum",
-        "description": "Pesquisar por Pokémons que sejam apenas do tipo erva, sem 2º tipo (por exemplo, Tangela, Chikorita, Lilligant)."
-      }
-    }
-  },
-  "about": {
-    "easterEgg": {
-      "button": "Mostrar Pokémon Aleatorio"
-    }
-  },
   "more": {
-    "contact": {
-      "heading": "Contacte-me",
-      "intro": "Olá, eu sou o <homepage>Sage</homepage> (eles/elas), e criei a Calculadora de Tipos de Pokémon (PKMN.help).",
-      "email": "Envie as suas ideias e agradecimentos por correio eletrónico para <email>pkmn@wavebeem.com</email>."
-    },
     "settings": {
-      "heading": "Definições",
       "language": {
         "label": "Idioma",
         "default": "Deteção automática de idioma",
@@ -232,34 +47,7 @@
           "dark": "Escuro",
           "night": "Noite"
         }
-      },
-      "versionGroup": {
-        "label": "Pokédex",
-        "help": "Controla os Pokémon e tipos disponíveis.",
-        "values": {
-          "all": "Pokédex nacional"
-        }
-      },
-      "typeCount": {
-        "label": "Número de tipos",
-        "help": "Os Pokémon podem ter três tipos de uma só vez se forem atingidos pela Maldição da Floresta ou pelo Doçura ou Travessura. O campo do terceiro tipo está oculto por predefinição, uma vez que raramente é utilizado.",
-        "values": {
-          "2": "Dois tipos (2)",
-          "3": "Três tipos (3)"
-        }
-      },
-      "battleVariant": {
-        "label": "Variante de batalha",
-        "help": "Durante uma Batalha Inversa, os confrontos de tipo são invertidos e nenhum tipo é imune a outro.",
-        "values": {
-          "regular": "Regular",
-          "inverse_battle": "Batalha inversa"
-        }
       }
-    },
-    "changes": {
-      "heading": "O que há de novo",
-      "description": "Veja o que há de novo em <changelog>changelog</changelog>."
     },
     "help": {
       "heading": "Ajuda",
@@ -268,47 +56,12 @@
         "button": "Reiniciar"
       }
     },
-    "privacy": {
-      "heading": "Privacidade",
-      "description": "Nunca publicarei anúncios ou roubarei os seus dados pessoais. Utilizo o <plausible>Plausible Analytics</plausible>, que é auto-financiado, independente, está situado na UE e não armazena quaisquer cookies no seu computador."
-    },
-    "givingBack": {
-      "heading": "Demonstrar apreço",
-      "description": "Passei inúmeras horas a melhorar este site. Se aprecia o que fiz, considere fazer um donativo a instituições de caridade que apoiem a justiça racial e os direitos dos transexuais."
-    },
-    "thanks": {
-      "heading": "Agradecimentos especiais",
-      "description": "Veja todos os que ajudaram a criar este website nos <credits>credits</credits>."
-    },
     "openSource": {
-      "heading": "Fonte pública",
-      "description": "O código-fonte está disponível no <github>GitHub</github>."
+      "heading": "Fonte pública"
     },
     "legalInfo": {
       "heading": "Informações legais"
     }
-  },
-  "types": {
-    "normal": "Normal",
-    "fighting": "Lutador",
-    "flying": "Voador",
-    "poison": "Veneno",
-    "ground": "Terra",
-    "rock": "Pedra",
-    "bug": "Inseto",
-    "ghost": "Fantasma",
-    "steel": "Aço",
-    "fire": "Fogo",
-    "water": "Água",
-    "grass": "Erva",
-    "electric": "Elétrico",
-    "psychic": "Psíquico",
-    "ice": "Gelo",
-    "dragon": "Dragão",
-    "dark": "Sinistro",
-    "fairy": "Fada",
-    "stellar": "Estelar",
-    "none": "Nenhum"
   },
   "banners": {
     "updateReady": {

@@ -1,139 +1,30 @@
 Key,en,pt-BR
-title,Pokémon Type Calculator,Calculadora de Tipos Pokémon
+title,Eleon Type Calculator,
 navigation.offense,Attack,Ataque
 navigation.defense,Defense,Defesa
-navigation.pokedex,Pokédex,Pokédex
 navigation.other,Other,Outros
 navigation.settings,Settings,Configurações
 navigation.about,About,Sobre
 navigation.menu,Menu,Menu
 navigation.close,Close,Fechar
-offense.chooseTypes,Choose the type for each attack move,Escolher tipos
-offense.mode.combination,Dual-type attack,Tipo Duplo
-offense.mode.single,Single-type attack,Tipo Único
+offense.chooseTypes,Choose the type for each attack move,
+offense.mode.combination,Dual-type attack,
+offense.mode.single,Single-type attack,
 offense.matchups.summary.heading,Matchup summary,Sumário de Confrontos
 offense.matchups.summary.combinations.heading,Combinations,Combinações
 offense.matchups.summary.combinations.empty,No types,Sem tipos
 offense.matchups.types.heading,Matchup types,Tipos de Confrontos
-offense.abilities.choose,Choose abilities,Escolher habilidades
-offense.specialMoves.choose,Choose special moves,Escolher movimentos especiais
-offense.specialMoves.names.freeze-dry,Freeze-Dry,Freeze-Dry
-offense.specialMoves.names.thousand_arrows,Thousand Arrows,Thousand Arrows
-offense.specialMoves.names.flying_press,Flying Press,Flying Press
-offense.coverage.heading,Pokédex coverage,Cobertura da Pokédex
-offense.coverage.edit,Edit list,Editar lista
-offense.teraPokemon,Tera Pokémon,Pokémon Tera
-offense.coverageList.empty,No Pokémon found or no types selected,Não foram encontrados Pokémon ou nenhum tipo foi selecionado
-coverage.heading,Pokédex coverage,Cobertura a fraquezas
-coverage.paragraph1,"Import/export custom Pokédex CSV files to see coverage for different Pokémon. Create a custom CSV file with just the OU tier Pokémon, or even create your own Pokémon from scratch.",Importar/exportar arquivos CSV costumizados da Pokédex para ver cobertura de tipos para diferentes Pokémon. Crie um arquivo CSV customizado com só Pokémon de categoria OU ou até criar seu próprio Pokémon do zero!
-coverage.paragraph2,"CSV data is loaded by column header name, not column order, so you can add or re-order columns if you want (e.g. add a “tier” column, or a “notes” column).","Informações CSV são carregadas pelo nome do cabeçalho da coluna, então você pode adicionar ou reordenar colunas se quiser (por exemplo adicionar uma coluna ""categoria"" ou coluna ""notas"")."
-coverage.paragraph3,"CSV files can be edited with Google Sheets, LibreOffice, and more.","Arquivos CSV podem ser editados com Google Sheets, Microsoft Excel, OpenOffice, LibreOffice, Notepad e mais."
-coverage.csvHeaders.number,Number,Número
-coverage.csvHeaders.name,Name,Nome
-coverage.csvHeaders.type1,Type 1,1° Tipo
-coverage.csvHeaders.type2,Type 2,2° Tipo
-coverage.csvHeaders.type3,Type 3,3° Tipo
-coverage.export.button,Export,Exportar
-coverage.export.description,Export the default Pokédex to a CSV file,Exportar Pokédex padrão para um arquivo CSV
-coverage.import.button,Import,Importar
-coverage.import.description,Import an edited Pokédex CSV file,Importar Pokédex editada para arquivo CSV
-coverage.reset.button,Reset,Atualizar
-coverage.reset.description,Reset to the default Pokédex,Voltar a Pokédex padrão
-coverage.filename,PKMN.help type coverage.csv,PKMN.help type coverage.csv
-coverage.status.imported,Imported {{ n }} Pokémon forms from “{{ file }}”,Formas Pokémon importadas {{ n }} para “{{ file }}”
-coverage.status.exported,Exported default Pokémon forms,Formas Pokémon padrão exportadas
-coverage.status.reset,Loaded default Pokémon forms,Formas Pokémon padrão carregadas
-coverage.status.errored,Error loading CSV. Don't change header names.,Erro carregando CSV. Não mude o nome nos cabeçalhos.
-defense.chooseTypes,Choose defending Pokémon types,Escolher tipos
-defense.chooseAbility,Choose ability,Escolher habilidade
-defense.chooseTeraType,Choose tera type,Escolher tipo tera
-defense.abilityNames.none,None,Nenhuma
-defense.abilityNames.tinted_lens,Tinted Lens,Tinted Lens
-defense.abilityNames.scrappy,Scrappy,Scrappy
-defense.abilityNames.tera_shell,Tera Shell,Tera Shell
-defense.abilityNames.filter,Filter,Filter
-defense.abilityNames.wonder_guard,Wonder Guard,Wonder Guard
-defense.abilityNames.delta_stream,Delta Stream,Delta Stream
-defense.abilityNames.fluffy,Fluffy,Fluffy
-defense.abilityNames.purifying_salt,Purifying Salt,Purifying Salt
-defense.abilityNames.heatproof,Heatproof,Heatproof
-defense.abilityNames.water_bubble,Water Bubble,Water Bubble
-defense.abilityNames.thick_fat,Thick Fat,Thick Fat
-defense.abilityNames.earth_eater,Earth Eater,Earth Eater
-defense.abilityNames.levitate,Levitate,Levitate
-defense.abilityNames.flash_fire,Flash Fire,Flash Fire
-defense.abilityNames.well_baked_body,Well-Baked Body,Well-Baked Body
-defense.abilityNames.dry_skin,Dry Skin,Dry Skin
-defense.abilityNames.storm_drain,Storm Drain,Storm Drain
-defense.abilityNames.water_absorb,Water Absorb,Water Absorb
-defense.abilityNames.sap_sipper,Sap Sipper,Sap Sipper
-defense.abilityNames.lightning_rod,Lightning Rod,Lightning Rod
-defense.abilityNames.motor_drive,Motor Drive,Motor Drive
-defense.abilityNames.volt_absorb,Volt Absorb,Volt Absorb
-defense.abilityNames.primordial_sea,Primordial Sea,Primordial Sea
-defense.abilityNames.desolate_land,Desolate Land,Desolate Land
-defense.abilityNames.solid_rock,Solid Rock,Solid Rock
-defense.abilityNames.prism_armor,Prism Armor,Prism Armor
-defense.mode.solo,Solo defense,Solo
-defense.mode.team,Team defense,Time
+defense.chooseTypes,Choose defending Eleon types,
+defense.mode.solo,Solo defense,
+defense.mode.team,Team defense,
 defense.team.tableHeading,Matchup counts,Contagem de Confrontos
-defense.team.heading,Edit Pokémon team,Editar time Pokémon
-defense.team.add,Add Pokémon,Adicionar Pokémon
-defense.team.displayType,Table format,Formato da tabela
-defense.team.weak,Weak,Fraqueza
-defense.team.resist,Resist,Resistência
-defense.team.simple,Simple,Simples
-defense.team.complex,Complex,Complexo
+defense.team.heading,Edit team,
+defense.team.add,Add Eleon,
 defense.team.type,Type,Tipo
 defense.team.edit,Edit,Editar
 defense.team.remove,Remove,Remover
-pokedex.search.description,"Search by name, number, or types","Procurar por nome, número ou tipos"
-pokedex.search.help,Help,Ajuda
-pokedex.search.helpLong,"Help, search Pokédex","Ajuda, procurar na Pokédex"
-pokedex.search.notFound,No Pokémon found,Nenhum Pokémon encontrado
-pokedex.cry.text,Cry,Som
-pokedex.shiny.text,Shiny,Shiny
-pokedex.gender.text,Gender,Gênero
-pokedex.pagination.next,Next,Próximo
-pokedex.pagination.nextLong,Next,Próximo
-pokedex.pagination.previous,Prev,Anterior
-pokedex.pagination.previousLong,Previous,Anterior
-pokedex.pagination.firstLong,First,Primeiro
-pokedex.pagination.lastLong,Last,Último
-pokedex.sorting.sortBy,Sort by,Sortear por
-pokedex.sorting.auto,Auto,Padrão
-pokedex.stats.hp,HP,Vida
-pokedex.stats.hpLong,Hit Points,Pontos de vida
-pokedex.stats.attack,Attack,Ataque
-pokedex.stats.attackLong,Attack,Ataque
-pokedex.stats.defense,Defense,Defesa
-pokedex.stats.defenseLong,Defense,Defesa
-pokedex.stats.specialAttack,Sp. Atk.,Ataque Esp.
-pokedex.stats.specialAttackLong,Special Attack,Ataque especial
-pokedex.stats.specialDefense,Sp. Def.,Defesa Esp.
-pokedex.stats.specialDefenseLong,Special Defense,Defesa especial
-pokedex.stats.speed,Speed,Velocidade
-pokedex.stats.speedLong,Speed,Velocidade
-pokedex.stats.total,Total,Total
-pokedex.stats.totalLong,Total,Total
-pokedexHelp.title,Pokédex help,
-pokedexHelp.searchByName.heading,Search by name,Procura por nome
-pokedexHelp.searchByName.description,"You can search for a Pokémon by name. If you only remember part of the Pokémon's name, It can still probably find it for you. It can't deal with typos right now though.","Pode procurar um Pokémon pelo nome. Mesmo se lembrar apenas uma parte do nome, ainda assim pode ser encontrado para você. No entanto, não encontra se tiver erros de digitação"
-pokedexHelp.searchByNumber.heading,Search by number,Procura por número
-pokedexHelp.searchByNumber.description,"Search by national dex number. If you want Bulbasaur, type 1, #1, 001, #0001, etc.","Procura por número na NacionalDex. Se quiser Bulbasauro, por exemplo, procure por 1, não #001!"
-pokedexHelp.searchByType.heading,Search by type,Procura por tipo
-pokedexHelp.searchByType.description,Here are a few examples of how to search by type.,Aqui estão alguns exemplos de como procurar por algum tipo
-pokedexHelp.searchExamples.type.query,fire,fogo
-pokedexHelp.searchExamples.type.description,"Search for Pokémon that have Fire as either of their types in any form (e.g. Charmander, Charizard, Rotom).","Procure por um Pokémon que tenha fogo como um de seus tipos em qualquer forma (por exemplo Charmandar, Charizard ou Rotom)."
-pokedexHelp.searchExamples.doubleType.query,water flying,água voador
-pokedexHelp.searchExamples.doubleType.description,Search for Pokémon that are either Water/Flying (e.g. Gyarados) or Flying/Water (e.g. Cramorant).,Procure por um Pokémon que tenha água/voador (por exemplo Gyarados) ou voador/água (por exemplo Cramorant).
-pokedexHelp.searchExamples.singleType.query,grass none,planta nenhum
-pokedexHelp.searchExamples.singleType.description,"Search for Pokémon that are only Grass type, no 2nd type (e.g. Tangela, Chikorita, Lilligant).","Procure por um Pokémon que tenha apenas tipo planta, sem nenhum tipo secundário (por exemplo Tangela, Chikorita, Lilligant)."
-about.easterEgg.button,Show random Pokémon,Mostrar Pokémon aleatório
-more.contact.heading,Contact me,Entre em contato comigo
-more.contact.intro,"Hi, I'm <homepage>Sage</homepage> (they/them), the creator of PKMN.help (Pokémon Type Calculator).","Olá, eu sou  <homepage>Sage</homepage> (elu/delu), criei a Calculadora de Tipos Pokémon (PKMN.help)."
-more.contact.email,"Please email your thoughts and thanks to <email>pkmn@wavebeem.com</email>. I'm just one person spending my free time making this site, so please be kind. I read every email and value your honest feedback.","Por favor, pode mandar opiniões e agradecimentos para <email>pkmn@wavebeem.com</email>."
-more.settings.heading,Settings,Configurações
+more.contact.heading,About this calculator,
+more.contact.intro,This is a type effectiveness calculator for the Roblox game Eleons. It is an unofficial fan-made tool adapted from <homepage>PKMN.help</homepage> by Sage Fennel.,
 more.settings.language.label,Language,Idioma
 more.settings.language.default,Auto detect language,Detectar idioma automaticamente
 more.settings.language.official,Official languages,Idiomas Oficiais
@@ -144,51 +35,30 @@ more.settings.theme.values.auto,System default,Sistema padrão
 more.settings.theme.values.light,Light,Claro
 more.settings.theme.values.dark,Dark,Escuro
 more.settings.theme.values.night,Night,Noite
-more.settings.versionGroup.label,Pokédex,
-more.settings.versionGroup.help,Controls available Pokémon and types.,
-more.settings.versionGroup.values.all,National Pokédex,
-more.settings.typeCount.label,Number of types,Número de tipos
-more.settings.typeCount.help,Pokémon can briefly have three types at once if hit with Forest’s Curse or Trick-or-Treat. The third type field is hidden by default since it is rarely used.,Pokémon podem brevemente ter 3 tipos ao mesmo tempo se atingido por Maldição da Floresta (Forests's Curse) ou Doçura ou Travessura (Trick-or-Treat). O campo para terceiro tipo é escondido por padrão por ser raramente utilizado.
-more.settings.typeCount.values.2,Two types (2),Dois tipos (2)
-more.settings.typeCount.values.3,Three types (3),Três tipos (3)
-more.settings.battleVariant.label,Battle variant,Variação de Batalha
-more.settings.battleVariant.help,"During an Inverse Battle, type matchups are reversed and no type is immune to any other type.","Durante Batalhas Inversas, confrontos de tipo são invertidos e nenhum tipo é mais imune aos outros"
-more.settings.battleVariant.values.regular,Regular,Padrão
-more.settings.battleVariant.values.inverse_battle,Inverse Battle,Batalha Inversa
-more.changes.heading,What’s new,O que há de novo
-more.changes.description,See what’s new in the <changelog>changelog</changelog>.,Acompanhe novas mudanças no <changelog>changelog</changelog>.
 more.help.heading,Help,Ajuda
 more.help.serviceWorker.description,This button can help fix issues in the app.,Esse botão pode ajudar a consertar problemas com a aplicação.
 more.help.serviceWorker.button,Reset,Atualizar
-more.privacy.heading,Privacy,Privacidade
-more.privacy.description,"I will never run ads or steal your personal data. I use <plausible>Plausible Analytics</plausible>, which is self-funded, independent, hosted in the EU, and doesn't store any cookies on your computer.","Não uso e nunca usarei propagandas ou roubarei suas informações pessoais. Eu usei <plausible>Plausible Analytics</plausible>, que é auto-fundada, independente, hospedada na Europa e não acumula cookies no seu computador."
-more.givingBack.heading,Showing appreciation,Demonstrando carinho
-more.givingBack.description,"I have spent countless hours improving this site. If you appreciate what I've made, please consider donating to charities that support racial justice and transgender rights.","Dediquei incontáveis horas melhorando este site. Se aprecia o que fiz, por favor, considere doar para caridades que apoiam os direitos BIPOC e transsexuais."
-more.thanks.heading,Credits,Agradecimentos especiais
-more.thanks.description,See everyone who's helped make this website in the <credits>credits</credits>.,Veja todos que ajudaram a fazer este website nos <credits>credits</credits>.
 more.openSource.heading,Open source,Fonte
-more.openSource.description,Source code is available on <github>GitHub</github>.,Código fonte disponível em <github>GitHub</github>.
+more.openSource.description,This calculator is adapted from the open source <github>PKMN.help</github> project by Sage Fennel.,
 more.legalInfo.heading,Legal info,Informações Jurídicas
-types.normal,Normal,Normal
-types.fighting,Fighting,Lutador
-types.flying,Flying,Voador
-types.poison,Poison,Venenoso
-types.ground,Ground,Solo
-types.rock,Rock,Pedra
-types.bug,Bug,Inseto
-types.ghost,Ghost,Fantasma
-types.steel,Steel,Metal
-types.fire,Fire,Fogo
-types.water,Water,Água
-types.grass,Grass,Planta
-types.electric,Electric,Elétrico
-types.psychic,Psychic,Psíquico
-types.ice,Ice,Gelo
-types.dragon,Dragon,Dragão
-types.dark,Dark,Sombrio
-types.fairy,Fairy,Fada
-types.stellar,Stellar,Estelar
-types.none,None,Nenhum
+types.air,Air,
+types.basic,Basic,
+types.bug,Bug,
+types.dark,Dark,
+types.earth,Earth,
+types.electric,Electric,
+types.fairy,Fairy,
+types.fire,Fire,
+types.flora,Flora,
+types.frost,Frost,
+types.martial,Martial,
+types.metal,Metal,
+types.mystic,Mystic,
+types.psychic,Psychic,
+types.soul,Soul,
+types.toxic,Toxic,
+types.water,Water,
+types.none,None,
 banners.updateReady.description,An update is available,Uma atualização está disponível
 banners.updateReady.whatsNew,What's new,O que há de novo
 banners.updateReady.update,Update,Atualizar

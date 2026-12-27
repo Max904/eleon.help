@@ -4,7 +4,6 @@ import { Fragment, ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 import { useMediaQuery } from "usehooks-ts";
 import {
-  BattleVariant,
   defensiveMatchups,
   effectivenessToMatchupKey,
   GroupedMatchups,
@@ -12,8 +11,7 @@ import {
   matchupKeyToEffectiveness,
   offensiveMatchups,
 } from "../misc/data-matchups";
-import { AbilityName, SpecialMove, Type } from "../misc/data-types";
-import { VersionGroup } from "../misc/data-version-groups";
+import { Type } from "../misc/data-types";
 import { Badge } from "./Badge";
 import { Card } from "./Card";
 import { CollapsibleSection } from "./CollapsibleSection";
@@ -25,55 +23,23 @@ import { Flex } from "./Flex";
 import { IconAdd } from "./icons";
 import styles from "./Matchups.module.css";
 import { Meter } from "./Meter";
-import { PlainBadge } from "./PlainBadge";
 
 interface MatchupsProps {
   kind: "offense-single" | "offense-combination" | "defense";
-  battleVariant: BattleVariant;
-  versionGroup: VersionGroup;
   types: Type[];
-  teraType: Type;
-  ability: AbilityName;
-  offenseAbilities: readonly AbilityName[];
-  specialMoves: readonly SpecialMove[];
 }
 
-export function Matchups({
-  battleVariant,
-  kind,
-  versionGroup,
-  types,
-  teraType,
-  ability,
-  specialMoves,
-  offenseAbilities,
-}: MatchupsProps): ReactNode {
+export function Matchups({ kind, types }: MatchupsProps): ReactNode {
   const { t, i18n } = useTranslation();
   let matchups: GroupedMatchups;
   if (kind === "offense-single" || kind === "offense-combination") {
     matchups = offensiveMatchups({
-      battleVariant,
-      versionGroup,
       offenseTypes: types,
-      specialMoves,
-      offenseAbilities,
       kind: kind === "offense-combination" ? "combination" : "single",
     });
-    if (types.includes(Type.stellar)) {
-      matchups.matchups.unshift({
-        types: [Type.stellar],
-        // generation,
-        effectiveness: 2,
-        formName: "stellar",
-      });
-    }
   } else {
     matchups = defensiveMatchups({
-      battleVariant,
-      versionGroup,
       defenseTypes: types,
-      defenseTeraType: teraType,
-      abilityName: ability,
     });
   }
   const grouped = matchups.groupByEffectiveness();
@@ -173,19 +139,24 @@ export function Matchups({
                       </EmptyState>
                     )}
                     <div className={clsx(styles.grid)} data-kind={kind}>
-                      {list.map((x) => {
-                        if (x.formName === "stellar") {
+                      {list.map((x, index) => {
+                        const displayTypes = x.types.filter(
+                          (t) => t !== Type.none,
+                        );
+                        if (displayTypes.length === 1) {
                           return (
-                            <>
-                              <PlainBadge key="form-tera" width="regular">
-                                <Str id="offense.teraPokemon" />
-                              </PlainBadge>
+                            <Fragment key={index}>
                               <div />
+                              <Badge
+                                size="small"
+                                type={displayTypes[0]}
+                                variant="ghost"
+                              />
                               <div />
-                            </>
+                            </Fragment>
                           );
                         }
-                        return x.types.map((t, i) => {
+                        return displayTypes.map((t, i) => {
                           return (
                             <Fragment key={i}>
                               {i > 0 ? <IconAdd size={16} /> : null}
@@ -233,13 +204,6 @@ export function Matchups({
                 data-large={isLarge}
               >
                 {list.map((x) => {
-                  if (x.formName === "stellar") {
-                    return (
-                      <PlainBadge key="form-tera" width="full">
-                        <Str id="offense.teraPokemon" />
-                      </PlainBadge>
-                    );
-                  }
                   const displayTypes =
                     kind === "offense-single" ? x.types.slice(0, 1) : x.types;
                   return displayTypes.map((t) => {

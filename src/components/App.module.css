@@ -189,7 +189,6 @@
 
   .pkmn {
     font-weight: 900;
-    text-transform: uppercase;
     font-stretch: condensed;
     letter-spacing: calc(1em / 32);
   }

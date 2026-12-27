@@ -1,30 +1,20 @@
-[![Netlify Status](https://api.netlify.com/api/v1/badges/1673960f-312c-45ac-9e23-43caabe3b5bb/deploy-status)](https://app.netlify.com/sites/pkmn-help/deploys)
+# Eleon.help
 
-**👉 <https://www.PKMN.help>**
+_Eleons Type Calculator_
 
-# PKMN.help
+An unofficial fan-made type effectiveness calculator for the Roblox game
+[Eleons](https://www.roblox.com/), adapted from the open source
+[PKMN.help](https://www.pkmn.help) project by Sage Fennel.
 
-_Pokémon Type Calculator_
+## Features
 
-Your premier Pokémon companion:
+- Check attacking matchups for a single type or a combination of types
+- Check defensive matchups for a solo Eleon or an entire team
+- Permalinks for sharing calculators
+- Translated into many languages (with English fallback)
 
-- Check type matchups
-
-- Check type coverage against the Pokédex
-
-- Plan your team
-
-- View the Pokédex
-
-  - See HD Pokémon Home art
-
-  - Listen to Pokémon cry sound effects
-
-  - See shiny forms
-
-  - View stats
-
-- Translated into many languages
+The 17-type Eleons matchup chart is based on the community chart by Brumblin
+(&copy; Brumblin).
 
 ## Development
 
@@ -33,17 +23,22 @@ $ npm install
 $ npm start
 ```
 
-## Updating Pokédex data
+Then open <http://localhost:1510>.
 
-Make sure to delete all the images in `public/img` before running this command
-or all existing images will be kept
+Useful commands:
 
-```
-$ npm run update-pokedex
-```
+- `npm run dev` &mdash; start the dev server
+- `npm test` &mdash; typecheck, unit tests, formatting, and linting
+- `npm run build` &mdash; run tests and build the production site
+- `npm run fix:format` &mdash; auto-format source files
 
-or if you just want to update images without updating the Pokédex
+## Editing the type chart
 
-```
-$ npm run update-pokedex new-images
-```
+The type list lives in `src/misc/data-types.ts` and the matchup matrix lives in
+`src/misc/data-matchups.ts`. Both use the same chart order (Air, Basic, Bug,
+Dark, Earth, Electric, Fairy, Fire, Flora, Frost, Martial, Metal, Mystic,
+Psychic, Soul, Toxic, Water).
+
+The chart is covered by row and column summary tests in
+`src/misc/data-matchups.test.ts`. Run `npx vitest run` after editing it, and
+`npx vitest run -u` to update the per-type snapshots.

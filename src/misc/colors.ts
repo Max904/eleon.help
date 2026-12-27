@@ -4,27 +4,26 @@ import lchPlugin from "colord/plugins/lch";
 
 extend([a11yPlugin, lchPlugin]);
 
+// Colors sampled from the Eleons type chart headers.
 const typeColors = {
-  normal: "#9fa19f",
-  fighting: "#ff8000",
-  flying: "#81b9ef",
-  poison: "#9141cb",
-  ground: "#915121",
-  rock: "#afa981",
-  bug: "#91a119",
-  ghost: "#704170",
-  steel: "#60a1b8",
-  fire: "#e62829",
-  water: "#2980ef",
-  grass: "#3fa129",
-  electric: "#fac000",
-  psychic: "#ef4179",
-  ice: "#3fd8ff",
-  dragon: "#5060e1",
-  dark: "#50413f",
-  fairy: "#ef70ef",
+  air: "#78d0b8",
+  basic: "#a8a8a8",
+  bug: "#98c848",
+  dark: "#504058",
+  earth: "#a07060",
+  electric: "#f8c818",
+  fairy: "#f0a898",
+  fire: "#f86800",
+  flora: "#38c060",
+  frost: "#90c0c0",
+  martial: "#c84848",
+  metal: "#606898",
+  mystic: "#088880",
+  psychic: "#f848a0",
+  soul: "#6848a8",
+  toxic: "#905080",
+  water: "#7088f8",
   none: "#808080",
-  stellar: "#63b2a4",
 } as const;
 
 export function typeColorAlpha(

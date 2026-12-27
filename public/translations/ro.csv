@@ -1,139 +1,30 @@
 Key,en,ro
-title,Pokémon Type Calculator,Calculator pentru tipurile Pokémoni-lor
+title,Eleon Type Calculator,
 navigation.offense,Attack,Atac
 navigation.defense,Defense,Protecție
-navigation.pokedex,Pokédex,Pokédex
 navigation.other,Other,
 navigation.settings,Settings,
 navigation.about,About,
 navigation.menu,Menu,
 navigation.close,Close,
-offense.chooseTypes,Choose the type for each attack move,Alege tipuri
+offense.chooseTypes,Choose the type for each attack move,
 offense.mode.combination,Dual-type attack,
 offense.mode.single,Single-type attack,
 offense.matchups.summary.heading,Matchup summary,
 offense.matchups.summary.combinations.heading,Combinations,
 offense.matchups.summary.combinations.empty,No types,
 offense.matchups.types.heading,Matchup types,
-offense.abilities.choose,Choose abilities,Alege abilități
-offense.specialMoves.choose,Choose special moves,Alege abilități speciale
-offense.specialMoves.names.freeze-dry,Freeze-Dry,Freeze-Dry
-offense.specialMoves.names.thousand_arrows,Thousand Arrows,Thousand Arrows
-offense.specialMoves.names.flying_press,Flying Press,Flying Press
-offense.coverage.heading,Pokédex coverage,Acoperire Pokédex
-offense.coverage.edit,Edit list,Editează lista
-offense.teraPokemon,Tera Pokémon,Pokémoni Tera
-offense.coverageList.empty,No Pokémon found or no types selected,Niciun Pokémon găsit sau niciun tip selectat
-coverage.heading,Pokédex coverage,Acoperire Pokédex
-coverage.paragraph1,"Import/export custom Pokédex CSV files to see coverage for different Pokémon. Create a custom CSV file with just the OU tier Pokémon, or even create your own Pokémon from scratch.","Importă/Exportă fișiere Pokédex CSV proprii pentru a vedea nivelul de acoperire pentru diferiți Pokémoni. Creează un fișier CSV modificat, cu rangul Pokémon OU, sau chiar creează-ți propriul fișier de la început."
-coverage.paragraph2,"CSV data is loaded by column header name, not column order, so you can add or re-order columns if you want (e.g. add a “tier” column, or a “notes” column).","Datele CSV sunt încărcate după numele antentului coloanei, nu după ordinea coloanei, așa că poți adăuga sau re-organiza coloanele așa cum dorești (ex. poți adăuga o coloană ""rang"", sau o coloană ""note"")."
-coverage.paragraph3,"CSV files can be edited with Google Sheets, LibreOffice, and more.","Fișierele CSV pot fi editate cu Google Sheets, Microsoft Excel, OpenOffice, LibreOffice, Notepad și multe altele."
-coverage.csvHeaders.number,Number,Număr
-coverage.csvHeaders.name,Name,Nume
-coverage.csvHeaders.type1,Type 1,Tip 1
-coverage.csvHeaders.type2,Type 2,Tip 2
-coverage.csvHeaders.type3,Type 3,Tip 3
-coverage.export.button,Export,Exportează
-coverage.export.description,Export the default Pokédex to a CSV file,Exporteaza Pokémonul implicit spre un fișier CSV
-coverage.import.button,Import,Importă
-coverage.import.description,Import an edited Pokédex CSV file,Importă un fișier CSV editat de Pokédex
-coverage.reset.button,Reset,Resetează
-coverage.reset.description,Reset to the default Pokédex,Resetează Pokedéx-ul la modul implicit
-coverage.filename,PKMN.help type coverage.csv,PKMN.help tip coverage.csv
-coverage.status.imported,Imported {{ n }} Pokémon forms from “{{ file }}”,Importat {{ n }} forme de Pokémon de la „{{ file }}”
-coverage.status.exported,Exported default Pokémon forms,Forme de Pokémoni implicite exportate
-coverage.status.reset,Loaded default Pokémon forms,Încarcă forme de Pokémon implicit
-coverage.status.errored,Error loading CSV. Don't change header names.,Eroare la încărcarea CSV. Nu schimbați numele antetului.
-defense.chooseTypes,Choose defending Pokémon types,Alege tipuri
-defense.chooseAbility,Choose ability,Alege abilitatea
-defense.chooseTeraType,Choose tera type,Alege abilitatea tera
-defense.abilityNames.none,None,Niciuna
-defense.abilityNames.tinted_lens,Tinted Lens,Tinted Lens
-defense.abilityNames.scrappy,Scrappy,Scrappy
-defense.abilityNames.tera_shell,Tera Shell,Tera Shell
-defense.abilityNames.filter,Filter,Filter
-defense.abilityNames.wonder_guard,Wonder Guard,Wonder Guard
-defense.abilityNames.delta_stream,Delta Stream,Delta Stream
-defense.abilityNames.fluffy,Fluffy,Fluffy
-defense.abilityNames.purifying_salt,Purifying Salt,Purifying Salt
-defense.abilityNames.heatproof,Heatproof,Heatproof
-defense.abilityNames.water_bubble,Water Bubble,Water Bubble
-defense.abilityNames.thick_fat,Thick Fat,Thick Fat
-defense.abilityNames.earth_eater,Earth Eater,Earth Eater
-defense.abilityNames.levitate,Levitate,Levitate
-defense.abilityNames.flash_fire,Flash Fire,Flash Fire
-defense.abilityNames.well_baked_body,Well-Baked Body,Well-Baked Body
-defense.abilityNames.dry_skin,Dry Skin,Dry Skin
-defense.abilityNames.storm_drain,Storm Drain,Storm Drain
-defense.abilityNames.water_absorb,Water Absorb,Water Absorb
-defense.abilityNames.sap_sipper,Sap Sipper,Sap Sipper
-defense.abilityNames.lightning_rod,Lightning Rod,Lightning Rod
-defense.abilityNames.motor_drive,Motor Drive,Motor Drive
-defense.abilityNames.volt_absorb,Volt Absorb,Volt Absorb
-defense.abilityNames.primordial_sea,Primordial Sea,Primordial Sea
-defense.abilityNames.desolate_land,Desolate Land,Desolate Land
-defense.abilityNames.solid_rock,Solid Rock,Piatră Solidă
-defense.abilityNames.prism_armor,Prism Armor,
-defense.mode.solo,Solo defense,Solo
-defense.mode.team,Team defense,Echipă
+defense.chooseTypes,Choose defending Eleon types,
+defense.mode.solo,Solo defense,
+defense.mode.team,Team defense,
 defense.team.tableHeading,Matchup counts,Matchup counts
-defense.team.heading,Edit Pokémon team,Editează echipa Pokémon
-defense.team.add,Add Pokémon,Adaugă Pokémon
-defense.team.displayType,Table format,Format Tabel
-defense.team.weak,Weak,Slab
-defense.team.resist,Resist,Rezistent
-defense.team.simple,Simple,Simplu
-defense.team.complex,Complex,Complex
+defense.team.heading,Edit team,
+defense.team.add,Add Eleon,
 defense.team.type,Type,Tip
 defense.team.edit,Edit,Editează
 defense.team.remove,Remove,Înlătură
-pokedex.search.description,"Search by name, number, or types","Caută după nume, număr sau tipuri"
-pokedex.search.help,Help,Ajutor
-pokedex.search.helpLong,"Help, search Pokédex","Ajutor, caută în Pokedex"
-pokedex.search.notFound,No Pokémon found,Niciun Pokémon gasit
-pokedex.cry.text,Cry,Sunetul Pokémon-ului
-pokedex.shiny.text,Shiny,Strălucitor
-pokedex.gender.text,Gender,
-pokedex.pagination.next,Next,Următoarea
-pokedex.pagination.nextLong,Next,Următoarea
-pokedex.pagination.previous,Prev,Anterior
-pokedex.pagination.previousLong,Previous,Anterior
-pokedex.pagination.firstLong,First,Primul
-pokedex.pagination.lastLong,Last,Ultimul
-pokedex.sorting.sortBy,Sort by,
-pokedex.sorting.auto,Auto,
-pokedex.stats.hp,HP,HP
-pokedex.stats.hpLong,Hit Points,Hit Points
-pokedex.stats.attack,Attack,Atac
-pokedex.stats.attackLong,Attack,Atac
-pokedex.stats.defense,Defense,Protecție
-pokedex.stats.defenseLong,Defense,Protecție
-pokedex.stats.specialAttack,Sp. Atk.,Atk. Sp.
-pokedex.stats.specialAttackLong,Special Attack,Atac Special
-pokedex.stats.specialDefense,Sp. Def.,Sp. Def.
-pokedex.stats.specialDefenseLong,Special Defense,Protecție Specială
-pokedex.stats.speed,Speed,Rapiditate
-pokedex.stats.speedLong,Speed,Rapiditate
-pokedex.stats.total,Total,Total
-pokedex.stats.totalLong,Total,Total
-pokedexHelp.title,Pokédex help,
-pokedexHelp.searchByName.heading,Search by name,Caută după nume
-pokedexHelp.searchByName.description,"You can search for a Pokémon by name. If you only remember part of the Pokémon's name, It can still probably find it for you. It can't deal with typos right now though.","Puteți căuta un Pokémon după nume. Dacă îți amintești doar o parte din numele Pokémon-ului, probabil că îl poate găsi pentru tine. Totuși, nu poate face față greșelilor de scriere acum."
-pokedexHelp.searchByNumber.heading,Search by number,Caută după număr
-pokedexHelp.searchByNumber.description,"Search by national dex number. If you want Bulbasaur, type 1, #1, 001, #0001, etc.","Caută după numărul de Pokedex național. Dacă vrei Bulbasaur, pune doar 1, nu #001."
-pokedexHelp.searchByType.heading,Search by type,Caută după tip
-pokedexHelp.searchByType.description,Here are a few examples of how to search by type.,Iată câteva exemple despre cum să căutați după tip.
-pokedexHelp.searchExamples.type.query,fire,foc
-pokedexHelp.searchExamples.type.description,"Search for Pokémon that have Fire as either of their types in any form (e.g. Charmander, Charizard, Rotom).","Căutați Pokémon care au Foc ca oricare dintre tipurile lor, sub orice formă (de exemplu, Charmander, Charizard, Rotom)."
-pokedexHelp.searchExamples.doubleType.query,water flying,apă / zburător
-pokedexHelp.searchExamples.doubleType.description,Search for Pokémon that are either Water/Flying (e.g. Gyarados) or Flying/Water (e.g. Cramorant).,Caută Pokémoni care sunt apă/ zburător ( de exemplu: Gyrados) sau zburător /apă (de exemplu: Cramorant).
-pokedexHelp.searchExamples.singleType.query,grass none,iarbă / nimic
-pokedexHelp.searchExamples.singleType.description,"Search for Pokémon that are only Grass type, no 2nd type (e.g. Tangela, Chikorita, Lilligant).","Căutați Pokémon care sunt doar tip iarbă, fără al doilea tip (de exemplu, Tangela, Chikorita, Lilligant)."
-about.easterEgg.button,Show random Pokémon,
-more.contact.heading,Contact me,Contactează-mă
-more.contact.intro,"Hi, I'm <homepage>Sage</homepage> (they/them), the creator of PKMN.help (Pokémon Type Calculator).","Bună, sunt <homepage>Sage</homepage> (ei/lor) și am creat Calculator tip Pokémon (PKMN.help)."
-more.contact.email,"Please email your thoughts and thanks to <email>pkmn@wavebeem.com</email>. I'm just one person spending my free time making this site, so please be kind. I read every email and value your honest feedback.",Trimite idei și mulțumiri la <email>pkmn@wavebeem.com</email>.
-more.settings.heading,Settings,Setări
+more.contact.heading,About this calculator,
+more.contact.intro,This is a type effectiveness calculator for the Roblox game Eleons. It is an unofficial fan-made tool adapted from <homepage>PKMN.help</homepage> by Sage Fennel.,
 more.settings.language.label,Language,Limbă
 more.settings.language.default,Auto detect language,Detectează limba automat
 more.settings.language.official,Official languages,Limbi oficiale
@@ -144,51 +35,30 @@ more.settings.theme.values.auto,System default,Mod implicit
 more.settings.theme.values.light,Light,Luminos
 more.settings.theme.values.dark,Dark,Întunecat
 more.settings.theme.values.night,Night,Noapte
-more.settings.versionGroup.label,Pokédex,
-more.settings.versionGroup.help,Controls available Pokémon and types.,
-more.settings.versionGroup.values.all,National Pokédex,
-more.settings.typeCount.label,Number of types,Numărul de tipuri
-more.settings.typeCount.help,Pokémon can briefly have three types at once if hit with Forest’s Curse or Trick-or-Treat. The third type field is hidden by default since it is rarely used.,"Pokémon-ul poate avea trei tipuri simultan dacă este lovit cu Forest's Curse sau Trick-or-Treat. Al treilea câmp de tip este ascuns în mod implicit, deoarece este rar folosit."
-more.settings.typeCount.values.2,Two types (2),Două tipuri (2)
-more.settings.typeCount.values.3,Three types (3),Trei tipuri (3)
-more.settings.battleVariant.label,Battle variant,
-more.settings.battleVariant.help,"During an Inverse Battle, type matchups are reversed and no type is immune to any other type.",
-more.settings.battleVariant.values.regular,Regular,
-more.settings.battleVariant.values.inverse_battle,Inverse Battle,
-more.changes.heading,What’s new,Noutăți
-more.changes.description,See what’s new in the <changelog>changelog</changelog>.,Vezi ce e nou în <changelog>changelog</changelog>.
 more.help.heading,Help,Ajutor
 more.help.serviceWorker.description,This button can help fix issues in the app.,Acest buton poate repara probleme în această aplicație.
 more.help.serviceWorker.button,Reset,Resetare
-more.privacy.heading,Privacy,Intimitate
-more.privacy.description,"I will never run ads or steal your personal data. I use <plausible>Plausible Analytics</plausible>, which is self-funded, independent, hosted in the EU, and doesn't store any cookies on your computer.","Nu voi difuza niciodată reclame sau nu voi fura datele dumneavoastră personale. Folosesc <plausible>Plausible Analytics</plausible>, care este autofinanțat, independent, găzduit în UE și nu stochează niciun cookie pe computerul dvs."
-more.givingBack.heading,Showing appreciation,Arată-ți aprecierea
-more.givingBack.description,"I have spent countless hours improving this site. If you appreciate what I've made, please consider donating to charities that support racial justice and transgender rights.","Am petrecut o mulțime de ore îmbunătățind acest site. Dacă apreciezi ce am facut, te rog consideră să donezi către organizații de caritate care sprijină persoanele BIPOC și drepturile transgender."
-more.thanks.heading,Credits,Mulțumiri speciale
-more.thanks.description,See everyone who's helped make this website in the <credits>credits</credits>.,Vezi toate persoanele care m-au ajutat să realizez acest website în <credits>credits</credits>.
 more.openSource.heading,Open source,Open source
-more.openSource.description,Source code is available on <github>GitHub</github>.,Codul sursă este valabil pe <github>Github</github>.
+more.openSource.description,This calculator is adapted from the open source <github>PKMN.help</github> project by Sage Fennel.,
 more.legalInfo.heading,Legal info,Informații legale
-types.normal,Normal,Normal
-types.fighting,Fighting,Luptător
-types.flying,Flying,Zburător
-types.poison,Poison,Otrăvitor
-types.ground,Ground,Pamânt
-types.rock,Rock,Piatră
-types.bug,Bug,Insectă
-types.ghost,Ghost,Fantomă
-types.steel,Steel,Oțel
-types.fire,Fire,Foc
-types.water,Water,Apă
-types.grass,Grass,Iarbă
-types.electric,Electric,Electric
-types.psychic,Psychic,Psihic
-types.ice,Ice,Gheață
-types.dragon,Dragon,Dragon
-types.dark,Dark,Întuneric
-types.fairy,Fairy,Zână
-types.stellar,Stellar,Stellar
-types.none,None,Nimic
+types.air,Air,
+types.basic,Basic,
+types.bug,Bug,
+types.dark,Dark,
+types.earth,Earth,
+types.electric,Electric,
+types.fairy,Fairy,
+types.fire,Fire,
+types.flora,Flora,
+types.frost,Frost,
+types.martial,Martial,
+types.metal,Metal,
+types.mystic,Mystic,
+types.psychic,Psychic,
+types.soul,Soul,
+types.toxic,Toxic,
+types.water,Water,
+types.none,None,
 banners.updateReady.description,An update is available,Un update este disponibil
 banners.updateReady.whatsNew,What's new,Noutăți
 banners.updateReady.update,Update,Se face update

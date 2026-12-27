@@ -1,34 +1,25 @@
 import { clsx } from "clsx";
 import { typeColor, typeColorBG } from "../misc/colors";
-import { Type, typesForVersionGroup } from "../misc/data-types";
+import { MAX_TYPES, Type, types } from "../misc/data-types";
 import styles from "./MultiTypeSelector.module.css";
 import { customProperties } from "../misc/customProperties";
 import { Flex } from "./Flex";
 import { ReactNode } from "react";
 import { TypeIcon } from "./TypeIcon";
 import { IconCheck } from "./icons";
-import { VersionGroup } from "../misc/data-version-groups";
 import { Str } from "./Str";
 
 type MultiTypeSelectorProps = {
-  versionGroup: VersionGroup;
   onChange(types: Type[]): void;
   value: Type[];
   limit?: number;
-  hideStellar?: boolean;
 };
 
 export function MultiTypeSelector({
-  versionGroup,
   onChange,
   value,
-  limit,
-  hideStellar = false,
+  limit = MAX_TYPES,
 }: MultiTypeSelectorProps): ReactNode {
-  let types = typesForVersionGroup(versionGroup);
-  if (hideStellar) {
-    types = types.filter((t) => t !== Type.stellar);
-  }
   return (
     <div className={styles.root} data-limit={limit}>
       {types.map((type) => {
@@ -42,10 +33,7 @@ export function MultiTypeSelector({
               } else {
                 types.add(type);
               }
-              let newValue = [...types];
-              if (limit) {
-                newValue = newValue.slice(-limit);
-              }
+              const newValue = [...types].slice(-limit);
               onChange(newValue);
             }}
             aria-pressed={isChecked}
