@@ -6,19 +6,31 @@ import { filePaths, filePathToRegExp } from "./vite/filePaths";
 import { servePrettyUrls } from "./vite/servePrettyUrls";
 import { translations } from "./vite/translations";
 
-function pwaIcon(kind: "regular" | "maskable", size: number) {
+function pwaIcon(base: string, kind: "regular" | "maskable", size: number) {
   const iconVersion = 8;
   return {
-    src: `/app-icon-${kind}-${size}.png?v=${iconVersion}`,
+    src: `${base}app-icon-${kind}-${size}.png?v=${iconVersion}`,
     sizes: `${size}x${size}`,
     type: "image/png",
     ...(kind === "maskable" && { purpose: "maskable" }),
   };
 }
 
+// GitHub Pages project sites live under /<repo>/, while local dev and Netlify
+// serve from /. The deploy workflow sets VITE_BASE_PATH to the repo subpath.
+function normalizeBase(raw: string | undefined): string {
+  const trimmed = raw?.trim();
+  if (!trimmed || trimmed === "/") {
+    return "/";
+  }
+  return `/${trimmed.replace(/^\/+|\/+$/g, "")}/`;
+}
+
 // https://vitejs.dev/config/
 export default defineConfig((env) => {
+  const base = normalizeBase(process.env.VITE_BASE_PATH);
   const config: UserConfigExport = {
+    base,
     server: {
       port: 1510,
     },
@@ -75,13 +87,15 @@ export default defineConfig((env) => {
           short_name: "Eleon.help",
           description: "Eleons Type Calculator",
           lang: "en",
-          id: "/",
-          start_url: "/",
-          scope: "/",
+          id: base,
+          start_url: base,
+          scope: base,
           // orientation: "any",
           icons: [
-            ...[16, 32, 180, 192, 512].map((size) => pwaIcon("regular", size)),
-            ...[180, 192, 512].map((size) => pwaIcon("maskable", size)),
+            ...[16, 32, 180, 192, 512].map((size) =>
+              pwaIcon(base, "regular", size),
+            ),
+            ...[180, 192, 512].map((size) => pwaIcon(base, "maskable", size)),
           ],
 
           // Since you can't override the theme and background colors based on
@@ -114,15 +128,15 @@ export default defineConfig((env) => {
           // so the type symbol masks are available offline too.
           globPatterns: ["**/*.{js,css,html}", "assets/*.png"],
           navigateFallbackDenylist: [
-            /^\/p\//,
-            /^\/changelog\//,
-            /^\/licenses\//,
-            /^\/credits\//,
-            /^\/404\//,
+            filePathToRegExp("/p/*", base),
+            filePathToRegExp("/changelog/*", base),
+            filePathToRegExp("/licenses/*", base),
+            filePathToRegExp("/credits/*", base),
+            filePathToRegExp("/404/*", base),
             // Without these, a direct browser navigation to a missing one hits
             // navigateFallback instead of the network, and gets the cached app
             // shell instead of a 404. See vite/filePaths.ts.
-            ...filePaths.map(filePathToRegExp),
+            ...filePaths.map((pattern) => filePathToRegExp(pattern, base)),
           ],
           // Dev-only and static pages shouldn't get cached in the service
           // worker. The internal-only "/_/" screens (see src/components/

@@ -22,11 +22,14 @@ export const filePaths = [
   "/sw.js",
 ];
 
-export function filePathToRegExp(pattern: string): RegExp {
+export function filePathToRegExp(pattern: string, base = "/"): RegExp {
+  const normalizedBase = base.endsWith("/") ? base : `${base}/`;
+  const withBase = (path: string) =>
+    `${normalizedBase}${path.replace(/^\/+/, "")}`;
   if (pattern.endsWith("*")) {
-    const prefix = RegExp.escape(pattern.slice(0, -1));
+    const prefix = RegExp.escape(withBase(pattern.slice(0, -1)));
     return new RegExp(`^${prefix}`);
   }
-  const exact = RegExp.escape(pattern);
+  const exact = RegExp.escape(withBase(pattern));
   return new RegExp(`^${exact}$`);
 }

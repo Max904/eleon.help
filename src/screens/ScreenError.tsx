@@ -86,7 +86,7 @@ ${JSON.stringify(sessionStorage)}
         <p>You can try returning to the main page.</p>
 
         <p>
-          <a className={styles.link} href="/">
+          <a className={styles.link} href={import.meta.env.BASE_URL}>
             Back to main page
           </a>
         </p>

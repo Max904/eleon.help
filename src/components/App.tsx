@@ -41,63 +41,72 @@ import {
 import { PageNav } from "./PageNav";
 import { DebugSettings } from "../misc/DebugSettings";
 
-const router = createBrowserRouter([
-  {
-    path: "/",
-    element: <Layout />,
-    errorElement: <ScreenError />,
-    children: [
-      { index: true, element: <Navigate replace to="/defense/solo/" /> },
-      {
-        path: "offense",
-        children: [
-          { index: true, element: <Navigate replace to="single/" /> },
-          { path: "combination", element: <Navigate replace to="../dual/" /> },
-          { path: "dual", element: <ScreenOffense mode="combination" /> },
-          { path: "single", element: <ScreenOffense mode="single" /> },
-        ],
-      },
-      {
-        path: "defense",
-        children: [
-          { index: true, element: <Navigate replace to="solo/" /> },
-          { path: "solo", element: <ScreenDefense /> },
-          { path: "team", element: <ScreenDefenseTeam /> },
-        ],
-      },
-      { path: "about", element: <ScreenAbout /> },
-      { path: "settings", element: <ScreenSettings /> },
-      {
-        // Not linked from anywhere in the app UI, and lazy-loaded so it's
-        // never bundled or precached for offline use for regular visitors.
-        // See the "ScreenDev" globIgnores entry in vite.config.ts.
-        path: "_",
-        children: [
-          {
-            index: true,
-            async lazy() {
-              const { ScreenDevIndex } = await import(
-                "../screens/ScreenDevIndex"
-              );
-              return { Component: ScreenDevIndex };
+// React Router wants a basename without a trailing slash, except for root.
+const basename = import.meta.env.BASE_URL.replace(/\/$/, "") || "/";
+
+const router = createBrowserRouter(
+  [
+    {
+      path: "/",
+      element: <Layout />,
+      errorElement: <ScreenError />,
+      children: [
+        { index: true, element: <Navigate replace to="/defense/solo/" /> },
+        {
+          path: "offense",
+          children: [
+            { index: true, element: <Navigate replace to="single/" /> },
+            {
+              path: "combination",
+              element: <Navigate replace to="../dual/" />,
             },
-          },
-          {
-            path: "style-guide",
-            async lazy() {
-              const { ScreenDevStyleGuide } = await import(
-                "../screens/ScreenDevStyleGuide"
-              );
-              return { Component: ScreenDevStyleGuide };
+            { path: "dual", element: <ScreenOffense mode="combination" /> },
+            { path: "single", element: <ScreenOffense mode="single" /> },
+          ],
+        },
+        {
+          path: "defense",
+          children: [
+            { index: true, element: <Navigate replace to="solo/" /> },
+            { path: "solo", element: <ScreenDefense /> },
+            { path: "team", element: <ScreenDefenseTeam /> },
+          ],
+        },
+        { path: "about", element: <ScreenAbout /> },
+        { path: "settings", element: <ScreenSettings /> },
+        {
+          // Not linked from anywhere in the app UI, and lazy-loaded so it's
+          // never bundled or precached for offline use for regular visitors.
+          // See the "ScreenDev" globIgnores entry in vite.config.ts.
+          path: "_",
+          children: [
+            {
+              index: true,
+              async lazy() {
+                const { ScreenDevIndex } = await import(
+                  "../screens/ScreenDevIndex"
+                );
+                return { Component: ScreenDevIndex };
+              },
             },
-          },
-        ],
-      },
-      { path: "_error", element: <Crash /> },
-      { path: "*", element: <Navigate replace to="/defense/solo/" /> },
-    ],
-  },
-]);
+            {
+              path: "style-guide",
+              async lazy() {
+                const { ScreenDevStyleGuide } = await import(
+                  "../screens/ScreenDevStyleGuide"
+                );
+                return { Component: ScreenDevStyleGuide };
+              },
+            },
+          ],
+        },
+        { path: "_error", element: <Crash /> },
+        { path: "*", element: <Navigate replace to="/defense/solo/" /> },
+      ],
+    },
+  ],
+  { basename },
+);
 
 function getFallback(key: string): string {
   if (key === "title") {

@@ -20,7 +20,7 @@ export const i18n = i18next
       // text. Let's just ignore the namespace value so we can have shorter
       // filenames...
       //
-      // loadPath: "/locales/{{lng}}-{{ns}}.json",
-      loadPath: "/locales/{{lng}}.json",
+      // loadPath: `${import.meta.env.BASE_URL}locales/{{lng}}-{{ns}}.json`,
+      loadPath: `${import.meta.env.BASE_URL}locales/{{lng}}.json`,
     },
   });

@@ -65,8 +65,10 @@ const backIcon = await readFile(
 );
 
 // "Back to the app" link shown at the top of every static page below.
+// Relative links keep these pages working whether the app is served from the
+// domain root or from a GitHub Pages project subpath.
 const homeLink = html`<nav>
-  <a href="/" aria-label="Home">${backIcon}</a>
+  <a href="../" aria-label="Home">${backIcon}</a>
 </nav>`;
 
 // Shared shell for standalone static pages. Always includes the home link; the
@@ -78,7 +80,7 @@ function page({ title, body }: { title: string; body: string }): string {
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>${title} &ndash; Eleon.help</title>
-        <link rel="stylesheet" href="/static.css" />
+        <link rel="stylesheet" href="../static.css" />
       </head>
       <body>
         ${homeLink} ${body}

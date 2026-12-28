@@ -23,6 +23,7 @@
     "dev:lan": "vite --host",
     "prebuild": "tsx ./bin/prebuild.ts",
     "build": "vite build --mode production",
+    "postbuild": "node -e \"require('node:fs').copyFileSync('dist/index.html','dist/404.html')\"",
     "test-sw": "npm run -s build && npx serve -s dist",
     "preview": "vite preview",
     "test:js": "vitest",
